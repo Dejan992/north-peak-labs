@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /porridgelet/
 
 Sitemap: https://northpeaklabs.studio/sitemap.xml
