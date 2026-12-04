@@ -11,3 +11,4 @@ The home page is a teaser. It does not list product features, pricing, dates, cu
 ## Pages
 - [Home](https://northpeaklabs.studio/): coming-soon teaser
 - [Self-hosting LLMs on Kubernetes vs paying per token](https://northpeaklabs.studio/self-hosting-llms-kubernetes/): a decision checklist. Illustrative cost math, not client results.
+- [Early Atlas](https://northpeaklabs.studio/early-atlas/): a free iPhone and iPad app in development that helps parents teach ages 2 to 5 early math and reading in about 10 calm minutes a day. Not available yet. No price is set.

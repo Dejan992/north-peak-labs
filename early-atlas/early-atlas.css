@@ -1,0 +1,285 @@
+/* Page styles for /early-atlas/. Tokens, type, and the header live in /styles.css. */
+
+.ea-hero {
+  padding: clamp(1.5rem, 4vw, 3.25rem) 0 clamp(2.5rem, 6vw, 4.5rem);
+}
+.ea-hero-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.ea-hero h1 {
+  max-width: 9em;
+  font-size: clamp(2.7rem, 6vw, 4.4rem);
+}
+.ea-hero .lede {
+  margin-top: 0.35rem;
+  font-size: clamp(1.12rem, 2vw, 1.28rem);
+}
+.ea-pull {
+  margin: 1.35rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.ea-pull p {
+  max-width: 18em;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.28rem, 2.1vw, 1.6rem);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.ea-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 1.35rem 0 0;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--input-border);
+  color: var(--ink);
+  font-weight: 500;
+}
+.ea-fine {
+  max-width: 36rem;
+  margin: 0.9rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+.ea-disclaimer {
+  max-width: 40rem;
+  margin: 1rem 0 0;
+  color: var(--ink);
+  font-size: 1rem;
+}
+.ea-hero-shot {
+  margin: 0;
+}
+.ea-hero-shot img,
+.ea-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: var(--bg-elev);
+}
+.ea-hero-shot figcaption,
+.ea-shot figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.ea-features,
+.ea-steps,
+.ea-gallery,
+.ea-list,
+.ea-roadmap {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ea-features li {
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line);
+}
+.ea-features li:last-child { border-bottom: 1px solid var(--line); }
+.ea-features h3,
+.ea-steps h3,
+.ea-method h3 {
+  margin: 0.35rem 0 0.4rem;
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+}
+.ea-features p,
+.ea-steps p,
+.ea-method li,
+.ea-roadmap li {
+  margin: 0;
+  color: var(--ink-soft);
+}
+.ea-steps {
+  display: grid;
+  gap: 0.85rem;
+}
+.ea-steps li,
+.ea-method {
+  margin: 0;
+  padding: 1.15rem 1.05rem 1.25rem;
+  border: 1px solid var(--input-border);
+  background: var(--bg-elev);
+}
+.ea-rule,
+.ea-honest {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.1rem;
+  border-left: 3px solid var(--pine);
+  background: var(--wash);
+  color: var(--ink);
+}
+.ea-honest { max-width: 44rem; }
+.ea-honest p { margin: 0; }
+
+.ea-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.15rem 0.75rem;
+}
+.ea-shot { margin: 0; min-width: 0; }
+.ea-shot picture { display: block; }
+.ea-wide { grid-column: 1 / -1; }
+.ea-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.35rem;
+  aspect-ratio: 3 / 4;
+  margin: 0;
+  padding: 1rem;
+  border: 1px dashed var(--input-border);
+  background: var(--bg-elev);
+}
+.ea-pending {
+  margin: 0;
+  color: var(--ember);
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ea-slot-name {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.ea-origin {
+  margin: 0;
+  color: var(--ember);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ea-methods {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+.ea-method ul { margin: 0.35rem 0 0; padding-left: 1.15rem; }
+.ea-method li { margin: 0.35rem 0; }
+.ea-evidence {
+  margin: 1rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+.ea-evidence p { margin: 0; }
+.ea-cite {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.ea-cite cite { font-style: italic; }
+
+.ea-split { display: grid; gap: 2.75rem; }
+.ea-list li {
+  display: grid;
+  grid-template-columns: 1.1rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+.ea-list li:last-child { border-bottom: 1px solid var(--line); }
+.ea-dot,
+.ea-dash {
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-top: 0.45rem;
+  border: 1.5px solid var(--pine);
+  border-radius: 50%;
+}
+.ea-dot { background: var(--pine); }
+.ea-dash {
+  border-color: var(--muted);
+  position: relative;
+}
+.ea-dash::after {
+  content: "";
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  top: 50%;
+  height: 1.5px;
+  background: var(--muted);
+}
+
+.ea-roadmap { max-width: 40rem; }
+.ea-roadmap li {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line);
+}
+.ea-roadmap li:last-child { border-bottom: 1px solid var(--line); }
+.ea-roadmap strong { color: var(--ink); }
+
+.ea-faq { margin-top: 0.4rem; }
+.ea-faq .faq-item p { max-width: 42rem; }
+
+.ea-faq + .section-intro { margin-top: 1.75rem; }
+.ea-contact {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0.35rem;
+  font-weight: 500;
+  text-underline-offset: 0.18em;
+}
+
+.ea-footer .footer-inner { display: block; padding-top: 1.5rem; }
+.ea-footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.ea-footer .ea-disclaimer { margin-bottom: 0.8rem; }
+
+@media (max-width: 879px) {
+  .ea-hero-shot { max-width: 280px; margin-inline: auto; }
+}
+@media (min-width: 720px) {
+  .ea-steps { grid-template-columns: 1fr 1fr; }
+  .ea-methods { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 880px) {
+  .ea-hero-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(240px, 320px);
+    gap: 3rem;
+    align-items: center;
+  }
+  .ea-hero-shot { max-width: none; }
+  .ea-gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+  }
+  .ea-wide { grid-column: span 2; }
+  .ea-split {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 3.5rem;
+    align-items: start;
+  }
+}
+@media (min-width: 1000px) {
+  .ea-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
