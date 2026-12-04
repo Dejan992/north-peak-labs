@@ -39,18 +39,18 @@
     <meta property="og:image" content="https://northpeaklabs.studio/early-atlas/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Early Atlas, coming soon. You teach. It keeps track. A rhyme screen from the app in development sits beside the name." />
+    <meta property="og:image:alt" content="Early Atlas, coming soon. You teach. It keeps track. A Today screen from the app in development sits beside the name." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Early Atlas, coming soon | North Peak Labs" />
     <meta name="twitter:description" content="Early Atlas is a free iPhone and iPad app in development. Parents lead about 10 calm minutes a day of early math and reading for ages 2 to 5." />
     <meta name="twitter:image" content="https://northpeaklabs.studio/early-atlas/og-image.png" />
-    <meta name="twitter:image:alt" content="Early Atlas, coming soon. You teach. It keeps track. A rhyme screen from the app in development sits beside the name." />
+    <meta name="twitter:image:alt" content="Early Atlas, coming soon. You teach. It keeps track. A Today screen from the app in development sits beside the name." />
     <link rel="icon" href="../favicon.ico" sizes="any" />
     <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180" />
     <link rel="preload" href="../fonts/newsreader-500.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="../fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" as="image" type="image/webp" href="screens/rhyme-iphone-840.webp" imagesrcset="screens/rhyme-iphone-420.webp 420w, screens/rhyme-iphone-840.webp 840w" imagesizes="(min-width: 880px) 320px, 280px" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="screens/today-iphone-880.webp" imagesrcset="screens/today-iphone-440.webp 440w, screens/today-iphone-880.webp 880w" imagesizes="(min-width: 880px) 320px, 280px" fetchpriority="high" />
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="early-atlas.css" />
     <script type="application/ld+json">
@@ -250,10 +250,10 @@
             </div>
             <figure class="ea-hero-shot">
               <picture>
-                <source type="image/webp" srcset="screens/rhyme-iphone-420.webp 420w, screens/rhyme-iphone-840.webp 840w" sizes="(min-width: 880px) 320px, 280px" />
-                <img src="screens/rhyme-iphone-840.png" width="840" height="1824" alt="iPhone screen from the app in development. A rhyme activity shows the words cat and hat. The parent line reads: Show two pictures. You say both words. Buttons read Got it, With help, Not yet, and Not today. The sample child is fictional." fetchpriority="high" />
+                <source type="image/webp" srcset="screens/today-iphone-440.webp 440w, screens/today-iphone-880.webp 880w" sizes="(min-width: 880px) 320px, 280px" />
+                <img src="screens/today-iphone-880.png" width="880" height="1912" alt="iPhone Today screen from the app in development. Thursday, for the fictional child Mila, age 3. Warm-up is naming circles, triangles, and squares. The new step is a rhyme. Finish is rote counting to 5. A Start session button sits below." fetchpriority="high" />
               </picture>
-              <figcaption>A rhyme activity on iPhone. From the app in development.</figcaption>
+              <figcaption>Today, on iPhone. From the app in development.</figcaption>
             </figure>
           </div>
         </div>
@@ -299,110 +299,84 @@
             <p class="kicker">Screens</p>
             <div>
               <h2 id="screens-title">A look at the app in development.</h2>
-              <p class="section-intro">Screenshots from the app in development; details will change. The child in them is fictional: Mila, age 3. Where a capture still cuts off text, the frame says screenshot coming.</p>
+              <p class="section-intro">Screenshots from the app in development; details will change. The child in them is fictional: Mila, age 3.</p>
             </div>
           </div>
           <!--
-            Placeholder slots, in this order. Replace a slot with a <picture> only
-            after the capture no longer clips text. Two widths, WebP plus a PNG fallback.
-            Drop files in /early-atlas/screens/ under these names:
-              today-iphone-420.webp, today-iphone-840.webp, today-iphone-840.png
-                source: apps/ios/screenshots/iphone/04-today.png
-                (start control is cut off; the label is not visible)
-              five-frame-iphone-420.webp, five-frame-iphone-840.webp, five-frame-iphone-840.png
-                source: iphone/05-five-frame.png
-                (parent line ends at "The child")
-              number-bond-iphone-420.webp, number-bond-iphone-840.webp, number-bond-iphone-840.png
-                source: iphone/07-number-bond.png
-                (parent line ends at "5 on top,")
-              ten-frame-iphone-420.webp, ten-frame-iphone-840.webp, ten-frame-iphone-840.png
-                source: iphone/08-ten-frame.png
-                (parent line ends at "top row and")
-              shapes-iphone-420.webp, shapes-iphone-840.webp, shapes-iphone-840.png
-                source: iphone/10-shapes.png
-                (parent line ends at "square book or")
-              letter-sound-iphone-420.webp, letter-sound-iphone-840.webp, letter-sound-iphone-840.png
-                source: iphone/13-letter-sound.png
-                (parent line ends at "They say the")
-              today-dark-iphone-420.webp, today-dark-iphone-840.webp, today-dark-iphone-840.png
-                source: iphone/19-today-dark.png
-                (same clipped start control)
-              session-dark-iphone-420.webp, session-dark-iphone-840.webp, session-dark-iphone-840.png
-                source: iphone/20-session-dark.png
-                (same clipped five-frame line)
-            iPad Today (ipad/04-today.png) also clips words in a narrow column. Not used.
-            iPad five-frame (ipad/05-five-frame.png) still ends mid-sentence ("while you"). Not used.
-            Published captures: rhyme, progress, parent gate, and settings on iPhone, and progress on iPad.
+            Captures from Dejan992/early-learning commit dc22598.
+            iPhone exports are 440 and 880 wide (880x1912). iPad Today is 774 and 1548 (1548x2064).
+            Not published: ipad/14-progress.png cuts off the last skill row.
+            Onboarding says ages 2 to 7, which this page does not.
           -->
           <ul class="ea-gallery">
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Today</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/today-iphone-440.webp 440w, screens/today-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/today-iphone-880.png" width="880" height="1912" alt="iPhone Today screen. Thursday, for the fictional child Mila, age 3. The plan is a shapes warm-up, a rhyme, and rote counting to 5, with a Start session button." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>Today, on iPhone.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Five-frame</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/five-frame-iphone-440.webp 440w, screens/five-frame-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/five-frame-iphone-880.png" width="880" height="1912" alt="iPhone five-frame activity titled Five dots. The skill is rote counting to 5. The parent line asks the child to draw five big dots and count from one to five. Buttons read Got it, With help, Not yet, and Not today." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>Counting on a five-frame, on iPhone.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Number bond</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/number-bond-iphone-440.webp 440w, screens/number-bond-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/number-bond-iphone-880.png" width="880" height="1912" alt="iPhone number-bond activity titled A whole and two parts. The skill is composing to 5. The parent line says to draw 5 on top and two circles below that add to five." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>A number bond, on iPhone.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Ten-frame</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/ten-frame-iphone-440.webp 440w, screens/ten-frame-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/ten-frame-iphone-880.png" width="880" height="1912" alt="iPhone ten-frame activity titled Seven dots. The skill is count to 10. The parent line says to fill a ten-frame from the left, top row and then bottom row, and that the full frame is ten." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>Counting on a ten-frame, on iPhone.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Shapes</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/shapes-iphone-440.webp 440w, screens/shapes-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/shapes-iphone-880.png" width="880" height="1912" alt="iPhone shapes activity titled Circle, triangle, square. The parent line says to hand over a plate, a square book or napkin, and a paper triangle, and to name each one." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>Circles, triangles, and squares, on iPhone.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
                 <picture>
-                  <source type="image/webp" srcset="screens/rhyme-iphone-420.webp 420w, screens/rhyme-iphone-840.webp 840w" sizes="(min-width: 880px) 268px, 46vw" />
-                  <img src="screens/rhyme-iphone-840.png" width="840" height="1824" alt="iPhone rhyme activity. Two cards read cat and hat. The parent line says to show two pictures and say both words. The sample child is fictional." loading="lazy" decoding="async" />
+                  <source type="image/webp" srcset="screens/rhyme-iphone-440.webp 440w, screens/rhyme-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/rhyme-iphone-880.png" width="880" height="1912" alt="iPhone rhyme activity. Two cards read cat and hat. The parent line says to show two pictures, say both words, and let the child point to the pair that rhymes. The sample child is fictional." loading="lazy" decoding="async" />
                 </picture>
                 <figcaption>Rhyme, on iPhone.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Letter sounds</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/letter-sound-iphone-440.webp 440w, screens/letter-sound-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/letter-sound-iphone-880.png" width="880" height="1912" alt="iPhone letter-sound activity titled Say the sound. The skill lists s, a, t, p, i, n. The parent line says to show a plain letter card with no picture, and to mix those sounds a few at a time." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>A letter-sound card, on iPhone.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
                 <picture>
-                  <source type="image/webp" srcset="screens/progress-iphone-420.webp 420w, screens/progress-iphone-840.webp 840w" sizes="(min-width: 880px) 268px, 46vw" />
-                  <img src="screens/progress-iphone-840.png" width="840" height="1824" alt="iPhone progress map for the fictional sample child. Stroke and fill show skill state, and the page says color does not. Rote counting to 5 is marked secure. One-to-one correspondence is marked emerging." loading="lazy" decoding="async" />
+                  <source type="image/webp" srcset="screens/progress-iphone-440.webp 440w, screens/progress-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/progress-iphone-880.png" width="880" height="1912" alt="iPhone progress map for the fictional sample child. Stroke and fill show skill state, and the page says color does not. Rote counting to 5 is marked secure. Count to 10 is waiting on earlier steps." loading="lazy" decoding="async" />
                 </picture>
                 <figcaption>Progress map, on iPhone.</figcaption>
               </figure>
@@ -410,8 +384,8 @@
             <li>
               <figure class="ea-shot">
                 <picture>
-                  <source type="image/webp" srcset="screens/parent-gate-iphone-420.webp 420w, screens/parent-gate-iphone-840.webp 840w" sizes="(min-width: 880px) 268px, 46vw" />
-                  <img src="screens/parent-gate-iphone-840.png" width="840" height="1824" alt="iPhone parent gate. The heading is Grown-ups only. A keypad asks for a spoken number, with a control for Face ID or passcode, before settings, export, or deleting data." loading="lazy" decoding="async" />
+                  <source type="image/webp" srcset="screens/parent-gate-iphone-440.webp 440w, screens/parent-gate-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/parent-gate-iphone-880.png" width="880" height="1912" alt="iPhone parent gate. The heading is Grown-ups only. It asks the parent to enter the number one two three, with Face ID or passcode, before settings, export, or deleting data." loading="lazy" decoding="async" />
                 </picture>
                 <figcaption>Parent gate, on iPhone.</figcaption>
               </figure>
@@ -419,8 +393,8 @@
             <li>
               <figure class="ea-shot">
                 <picture>
-                  <source type="image/webp" srcset="screens/settings-iphone-420.webp 420w, screens/settings-iphone-840.webp 840w" sizes="(min-width: 880px) 268px, 46vw" />
-                  <img src="screens/settings-iphone-840.png" width="840" height="1824" alt="iPhone settings after the parent gate. The sample child is named Mila. Screen time is 10 minutes each session and 20 minutes each day. Export data and delete data are listed." loading="lazy" decoding="async" />
+                  <source type="image/webp" srcset="screens/settings-iphone-440.webp 440w, screens/settings-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/settings-iphone-880.png" width="880" height="1912" alt="iPhone settings after the parent gate. The fictional sample child is named Mila, age 3. Screen time is 10 minutes each session and 20 minutes each day. Export data and delete data are listed." loading="lazy" decoding="async" />
                 </picture>
                 <figcaption>Settings, on iPhone.</figcaption>
               </figure>
@@ -428,27 +402,27 @@
             <li class="ea-wide">
               <figure class="ea-shot">
                 <picture>
-                  <source type="image/webp" srcset="screens/progress-ipad-744.webp 744w, screens/progress-ipad-1488.webp 1488w" sizes="(min-width: 880px) 552px, calc(100vw - 2rem)" />
-                  <img src="screens/progress-ipad-1488.png" width="1488" height="2266" alt="iPad progress map. A legend reads Not tried, Emerging, Practicing, Secure, and Waiting on earlier steps. Math skills are listed for the fictional sample child, including rote counting to 5 marked secure." loading="lazy" decoding="async" />
+                  <source type="image/webp" srcset="screens/today-ipad-774.webp 774w, screens/today-ipad-1548.webp 1548w" sizes="(min-width: 880px) 552px, calc(100vw - 2rem)" />
+                  <img src="screens/today-ipad-1548.png" width="1548" height="2064" alt="iPad Today screen. Thursday, for the fictional child Mila, age 3. The session lists a shapes warm-up, a rhyme, and rote counting to 5, with a Start session button." loading="lazy" decoding="async" />
                 </picture>
-                <figcaption>Progress map, on iPad.</figcaption>
+                <figcaption>Today, on iPad.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Today, dark</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/today-dark-iphone-440.webp 440w, screens/today-dark-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/today-dark-iphone-880.png" width="880" height="1912" alt="iPhone Today screen in dark mode. Thursday, for the fictional child Mila, age 3. Finish is rote counting to 5. A Start session button sits below." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>Today, on iPhone, in dark mode.</figcaption>
               </figure>
             </li>
             <li>
               <figure class="ea-shot">
-                <div class="ea-placeholder">
-                  <p class="ea-pending">Screenshot coming</p>
-                  <p class="ea-slot-name">Session, dark</p>
-                </div>
+                <picture>
+                  <source type="image/webp" srcset="screens/session-dark-iphone-440.webp 440w, screens/session-dark-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/session-dark-iphone-880.png" width="880" height="1912" alt="iPhone five-frame session in dark mode. The skill is rote counting to 5. The parent line is complete, and the buttons read Got it, With help, Not yet, and Not today. The illustration well stays light." loading="lazy" decoding="async" />
+                </picture>
                 <figcaption>A session, on iPhone, in dark mode.</figcaption>
               </figure>
             </li>
