@@ -1,6 +1,6 @@
 # North Peak Labs
 
-Teaser site for [North Peak Labs](https://northpeaklabs.studio/). The home page says something big is coming: software factories as a service, and the future of automated software development. The earlier consulting homepage is in git history (through `47ed5cc`) and is not published.
+[North Peak Labs](https://northpeaklabs.studio/) shows how an AI assistant could compare an installed package with a security advisory and bring the evidence to a human reviewer. The demo uses fictional data and runs entirely in the browser.
 
 ## Deploy
 
@@ -31,11 +31,11 @@ The Google Search Console verification meta tag on the home page stays as it is.
 
 ## Contact
 
-The public address is `hello@northpeaklabs.studio`. “Get notified” and the address on the home page are mailto links. There is no form and no calendar embed.
+“Join the pilot”, “Discuss a pilot” and the footer email link open a message to `hello@northpeaklabs.studio` in the visitor’s email app.
 
 ## What is on the site
 
-- `index.html` — coming-soon teaser. Styles live in `styles.css`. A small script handles the theme choice.
+- `index.html` — interactive advisory demo. The home page uses `home.css` and `home.js` for the layout, demo and mountain graphic.
 - `self-hosting-llms-kubernetes/index.html` — decision checklist for a per-token LLM API versus self-hosting on Kubernetes. Linked from the home page footer as “Writing”.
 - `404.html` — branded not-found page, `noindex`.
 - `assets/` — portrait from the previous home page, kept in the repository and not linked.
@@ -44,4 +44,4 @@ The public address is `hello@northpeaklabs.studio`. “Get notified” and the a
 - `og-image.png` — social preview, 1200×630.
 - `robots.txt`, `sitemap.xml`, `llms.txt`.
 
-Theme follows the operating system until the visitor chooses light or dark. The choice is stored in `localStorage` under `npl-theme`.
+The home page uses a dark theme. The Writing page still uses `styles.css` and stores the visitor’s theme choice in `localStorage` under `npl-theme`.

@@ -1,13 +1,13 @@
 # North Peak Labs
-> North Peak Labs, LLC. Something big is coming: software factories as a service, and the future of automated software development. From builders who've been at Replit.
+> North Peak Labs, LLC is exploring how AI assistants can help teams check security advisories against the software they run.
 
-The home page is a teaser. It does not list product features, pricing, dates, customers, or results.
+The interactive demo compares three fictional Atlas builds with bulletin NP-17. It runs entirely in the browser and makes no system changes. The API and MCP integrations are proposals.
 
 ## Contact
 - Website: https://northpeaklabs.studio/
 - Email: hello@northpeaklabs.studio
-- The home page uses a mailto link. There is no form and the site does not store messages.
+- The pilot links open the visitor’s email app. The site does not store messages.
 
 ## Pages
-- [Home](https://northpeaklabs.studio/): coming-soon teaser
+- [Home](https://northpeaklabs.studio/) includes the [interactive advisory demo](https://northpeaklabs.studio/#demo).
 - [Self-hosting LLMs on Kubernetes vs paying per token](https://northpeaklabs.studio/self-hosting-llms-kubernetes/): a decision checklist. Illustrative cost math, not client results.

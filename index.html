@@ -1,34 +1,175 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="google-site-verification" content="gvaEY32qJc1qwaP7-pYh64ipRtgOFbgGZ_pUyJgfM-o" />
-<title>North Peak Labs — Security evidence for AI agents</title>
-<link rel="canonical" href="https://northpeaklabs.studio/">
-<meta name="description" content="Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer.">
-<meta property="og:title" content="North Peak Labs | Security evidence for AI agents"><meta property="og:url" content="https://northpeaklabs.studio/">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#071413;color:#edf7ef;font:16px/1.55 Arial,sans-serif;--lime:#c2ff78;--line:#28403b}header,main,footer{width:min(1180px,90%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:15px}header{height:88px;border-bottom:1px solid var(--line)}a{color:inherit;text-decoration:none}a:hover{color:var(--lime)}strong{font-size:19px;letter-spacing:-.6px}svg{vertical-align:middle;margin-right:10px}small,label,code{font:12px/1.6 monospace;letter-spacing:1.1px;color:var(--lime)}.btn,button,select{display:inline-block;border:1px solid #49625a;border-radius:7px;padding:12px 18px;color:inherit;background:#102320;font:600 14px Arial;cursor:pointer}.primary,.btn:hover,button:hover{color:#0b2015;background:var(--lime);border-color:var(--lime)}.primary:hover{background:white}section{position:relative;padding:clamp(60px,8vw,110px) 0;border-bottom:1px solid var(--line)}canvas{position:absolute;right:-5%;top:0;width:65%;height:100%;z-index:-1}h1,h2{font-weight:500;letter-spacing:-.065em;line-height:1.01;margin:24px 0}h1{font-size:clamp(50px,6.4vw,91px)}em{color:var(--lime);font-family:Georgia;font-weight:400}p{color:#b4c8c1;max-width:490px;font-size:18px}h2{font-size:clamp(36px,4vw,59px)}.hero p{margin-bottom:32px}.hero .btn{padding:16px 22px}.panel{background:#0c1f1c;border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,40px);margin-top:32px}.flow,.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}.flow button{text-align:left;min-height:64px}.flow button[aria-current=true]{border-color:var(--lime);background:#243e29;color:var(--lime)}article{border-left:2px solid var(--lime);padding-left:22px;min-height:160px}article p{max-width:720px}h3{font-size:24px;letter-spacing:-.6px;margin:8px 0}.grid{grid-template-columns:repeat(3,1fr);gap:36px}.grid p,footer{font-size:15px}footer{padding:34px 0;flex-wrap:wrap}select{max-width:100%}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #fff} @media(max-width:780px){canvas{width:110%;height:280px;top:auto;bottom:0}.hero{padding-bottom:260px}.grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.row{flex-wrap:wrap}header a:first-of-type{display:none}header .btn{padding:10px;font-size:12px}strong{font-size:16px}svg{width:28px;margin-right:3px}article{min-height:260px}.flow button{padding:8px}p{font-size:16px}}
-</style></head><body>
-<header><strong><svg width="39" height="34" viewBox="0 0 42 34" aria-hidden="true"><path fill="#c2ff78" d="M0 30 16 3l6 10-4 7-2-4-8 14zm14 0L29 5l13 25h-8l-5-12-7 12z"/></svg>North Peak Labs</strong><a href="#method">How it works</a><a class="btn" href="mailto:hello@northpeaklabs.studio?subject=Design%20partner">Join the pilot ↗</a></header>
-<main><section class="hero"><canvas aria-hidden="true"></canvas><small>● &nbsp; DEFENSIVE AI &nbsp; / &nbsp; IN DEVELOPMENT</small><h1>Agents move fast.<br><em>Defense should too.</em></h1><p>Give your AI assistant the evidence to answer one urgent question. Does this security alert affect the software we actually run?</p><a href="#demo" class="btn primary">Try the interactive demo ↓</a></section>
-<section id="demo"><small>01 &nbsp; / &nbsp; SIMULATED WORKFLOW</small><h2>One alert. Three possible answers.</h2><p>Change the installed version to see how the assessment changes. All examples are fictional and run in this browser.</p>
-<div class="panel"><div class="row"><label for="pkg">INSTALLED PACKAGE</label><select id="pkg"><option>Atlas 2.3.1</option><option>Atlas 2.3.4</option><option>Atlas 2.3.1 · custom build</option></select></div>
-<div class="flow"><button>01 &nbsp; Ask</button><button>02 &nbsp; Check</button><button>03 &nbsp; Assess</button><button>04 &nbsp; Review</button></div>
-<article aria-live="polite"><code></code><h3></h3><p></p></article><div class="row"><button id="back">← Back</button><button id="next" class="primary">Next →</button></div></div></section>
-<section id="method"><small>02 &nbsp; / &nbsp; PROPOSED INTEGRATION</small><h2>Keep your assistant.</h2><div class="grid"><div><h3>Connect once</h3><p>Use a read-only API from your product or an MCP tool in a compatible assistant. Share approved package metadata and an advisory ID.</p></div><div><h3>Trace the answer</h3><p>Compare version ranges with vendor guidance. Surface the source and flag custom builds that need more evidence.</p></div><div><h3>Keep human review</h3><p>Bring the assessment back to the existing ticket. Your team decides what to patch and when to close it.</p></div></div><a class="btn primary" href="mailto:hello@northpeaklabs.studio?subject=Pilot%20discussion">Discuss a pilot ↗</a></section></main>
-<footer>© North Peak Labs LLC <a href="https://northpeaklabs.studio/self-hosting-llms-kubernetes/">Writing ↗</a><a href="mailto:hello@northpeaklabs.studio">hello@northpeaklabs.studio</a></footer>
-<script>
-const q=s=>document.querySelector(s),pkg=q('#pkg'),buttons=[...document.querySelectorAll('.flow button')];let step=0;
-function show(i){
- step=i;const n=pkg.selectedIndex, data=[
- ['ASSISTANT','Does bulletin NP-17 affect our checkout service?','The assistant needs the installed build and the bulletin before it can answer. The selected inventory record is '+pkg.value+'.'],
- ['NORTH PEAK / SOURCE CHECK','Compare the installed build with NP-17','Fictional vendor bulletin NP-17 lists standard Atlas releases 2.0.0 through 2.3.3 as affected. Version 2.3.4 is the first fixed release. Custom builds require separate patch records.'],
- ['ASSESSMENT / NP-17',['Affected by version','Outside the affected range','Insufficient evidence'][n],['Atlas 2.3.1 falls inside the published range. This alone does not establish runtime exposure.','Atlas 2.3.4 includes the fix described in NP-17. This assessment covers only this bulletin.','A custom build may contain a backported fix. The version number alone cannot resolve this alert.'][n]],
- ['HUMAN REVIEW',['Review the upgrade','Verify the deployment','Request the patch record'][n],['Check compatibility and test the fixed version before approving a change.','Confirm the inventory matches production before closing the ticket.','Keep the ticket open until the maintainer confirms whether the fix was applied.'][n]+' No system changes were made.']
- ];buttons.forEach((b,j)=>b.setAttribute('aria-current',i===j));['code','h3','p'].forEach((s,j)=>q('article '+s).textContent=data[i][j]);q('#back').disabled=!i;q('#next').textContent=['Check evidence →','See assessment →','Review decision →','Restart ↻'][i]}
-buttons.forEach((b,i)=>b.onclick=()=>show(i));pkg.onchange=()=>show(step);q('#next').onclick=()=>show((step+1)%4);q('#back').onclick=()=>show(Math.max(0,step-1));show(0);
-const c=q('canvas'),ctx=c.getContext('2d');
-function draw(){
-let w=c.clientWidth,h=c.clientHeight;c.width=w*2;c.height=h*2;ctx.scale(2,2);
-for(let j=0;j<76;j++){let t=j/76;ctx.beginPath();for(let i=0;i<=240;i++){let x=i/240,y=.69+.21*t-.53*Math.exp(-((x-.61+.14*t)**2/.017+(t-.28)**2/.21))-.28*Math.exp(-((x-.88)**2/.022+(t-.58)**2/.18))+.032*Math.sin(x*17+t*9)+.012*Math.sin(x*41+t*6);ctx.lineTo(x*w,y*h)}
-let g=ctx.createLinearGradient(0,0,w,0);g.addColorStop(0,'transparent');g.addColorStop(.29,'#60cea32a');g.addColorStop(.63,j%12?'#99ed9e88':'#ceff75');g.addColorStop(1,'#70cdb52e');ctx.strokeStyle=g;ctx.lineWidth=j%12?.8:1.7;ctx.stroke()}}
-draw();window.addEventListener('resize',draw)
-</script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>North Peak Labs — Security evidence for AI agents</title>
+    <meta name="description" content="Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer." />
+    <link rel="canonical" href="https://northpeaklabs.studio/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="North Peak Labs" />
+    <meta name="google-site-verification" content="gvaEY32qJc1qwaP7-pYh64ipRtgOFbgGZ_pUyJgfM-o" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#071413" />
+    <meta property="og:title" content="North Peak Labs — Security evidence for AI agents" />
+    <meta property="og:description" content="Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="North Peak Labs" />
+    <meta property="og:url" content="https://northpeaklabs.studio/" />
+    <meta property="og:image" content="https://northpeaklabs.studio/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="North Peak Labs. Agents move fast. Defense should too." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="North Peak Labs — Security evidence for AI agents" />
+    <meta name="twitter:description" content="Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer." />
+    <meta name="twitter:image" content="https://northpeaklabs.studio/og-image.png" />
+    <meta name="twitter:image:alt" content="North Peak Labs. Agents move fast. Defense should too." />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
+    <link rel="preload" href="fonts/newsreader-500-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="home.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://northpeaklabs.studio/#org",
+          "name": "North Peak Labs",
+          "legalName": "North Peak Labs, LLC",
+          "url": "https://northpeaklabs.studio/",
+          "email": "hello@northpeaklabs.studio",
+          "description": "Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer.",
+          "logo": "https://northpeaklabs.studio/mark.png",
+          "image": "https://northpeaklabs.studio/og-image.png",
+          "founder": { "@id": "https://northpeaklabs.studio/#dejan" },
+          "sameAs": [
+            "https://github.com/Dejan992",
+            "https://www.linkedin.com/in/dejan-rajkovic"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://northpeaklabs.studio/#dejan",
+          "name": "Dejan Rajkovic",
+          "sameAs": [
+            "https://github.com/Dejan992",
+            "https://www.linkedin.com/in/dejan-rajkovic"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://northpeaklabs.studio/#website",
+          "url": "https://northpeaklabs.studio/",
+          "name": "North Peak Labs",
+          "description": "Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer.",
+          "publisher": { "@id": "https://northpeaklabs.studio/#org" },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://northpeaklabs.studio/#webpage",
+          "url": "https://northpeaklabs.studio/",
+          "name": "North Peak Labs — Security evidence for AI agents",
+          "description": "Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer.",
+          "isPartOf": { "@id": "https://northpeaklabs.studio/#website" },
+          "about": { "@id": "https://northpeaklabs.studio/#org" },
+          "mainEntity": { "@id": "https://northpeaklabs.studio/#org" },
+          "primaryImageOfPage": "https://northpeaklabs.studio/og-image.png",
+          "dateModified": "2026-12-23",
+          "inLanguage": "en-US"
+        }
+      ]
+    }
+    </script>
+    <script defer src="home.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="/">
+        <svg width="39" height="34" viewBox="0 0 42 34" aria-hidden="true">
+          <path fill="#c2ff78" d="M0 30 16 3l6 10-4 7-2-4-8 14zm14 0L29 5l13 25h-8l-5-12-7 12z" />
+        </svg>
+        North Peak Labs
+      </a>
+      <a class="method-link" href="#method">How it works</a>
+      <a class="btn" href="mailto:hello@northpeaklabs.studio?subject=Design%20partner">Join the pilot ↗</a>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <canvas aria-hidden="true"></canvas>
+        <small><span class="dot" aria-hidden="true"></span> Defensive AI <span>/</span> In development</small>
+        <h1>Agents move fast.<br /><em>Defense should too.</em></h1>
+        <p>Give your AI assistant the evidence to answer one urgent question. Does this security alert affect the software we actually run?</p>
+        <div class="hero-actions">
+          <a href="#demo" class="btn primary">Try the interactive demo ↓</a>
+          <a class="method-link" href="#method">How it works</a>
+        </div>
+      </section>
+
+      <section id="demo" aria-labelledby="demo-title">
+        <small>01 <span>/</span> Simulated workflow</small>
+        <h2 id="demo-title">One alert. Three possible answers.</h2>
+        <p>Change the installed version to see how the assessment changes. All examples are fictional and run in this browser.</p>
+        <noscript><p>Enable JavaScript to try the interactive demo.</p></noscript>
+        <div class="panel" hidden>
+          <div class="row package">
+            <label for="pkg">Installed package</label>
+            <select id="pkg">
+              <option>Atlas 2.3.1</option>
+              <option>Atlas 2.3.4</option>
+              <option>Atlas 2.3.1 · custom build</option>
+            </select>
+          </div>
+          <div class="flow" role="group" aria-label="Demo steps">
+            <button><span>01</span> Ask</button>
+            <button><span>02</span> Check</button>
+            <button><span>03</span> Assess</button>
+            <button><span>04</span> Review</button>
+          </div>
+          <article aria-live="polite" aria-atomic="true">
+            <small></small>
+            <h3></h3>
+            <p></p>
+          </article>
+          <div class="row controls">
+            <button id="back" disabled>← Back</button>
+            <button id="next" class="primary">Check evidence →</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="method" aria-labelledby="method-title">
+        <small>02 <span>/</span> Proposed integration</small>
+        <h2 id="method-title">Keep your assistant.</h2>
+        <div class="grid">
+          <div>
+            <h3>Connect once</h3>
+            <p>Use a read-only API from your product or an MCP tool in a compatible assistant. Share approved package metadata and an advisory ID.</p>
+          </div>
+          <div>
+            <h3>Trace the answer</h3>
+            <p>Compare version ranges with vendor guidance. Surface the source and flag custom builds that need more evidence.</p>
+          </div>
+          <div>
+            <h3>Keep human review</h3>
+            <p>Bring the assessment back to the existing ticket. Your team decides what to patch and when to close it.</p>
+          </div>
+        </div>
+        <a class="btn primary" href="mailto:hello@northpeaklabs.studio?subject=Pilot%20discussion">Discuss a pilot ↗</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© North Peak Labs LLC</span>
+      <a href="/self-hosting-llms-kubernetes/">Writing ↗</a>
+      <a href="mailto:hello@northpeaklabs.studio">hello@northpeaklabs.studio</a>
+    </footer>
+  </body>
+</html>
