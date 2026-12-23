@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!--
+      WORKING NAME. "Early Atlas" is provisional and not trademark-cleared.
+      The name is defined once, as the constant APP_NAME in the script below.
+      That script copies it into every [data-app-name] element.
+      The title, meta description, Open Graph and Twitter tags, and JSON-LD
+      repeat the same string because link-preview crawlers do not run scripts.
+      To rename, change APP_NAME and those tags together.
+    -->
+    <script>
+      window.APP_NAME = "Early Atlas";
+      (function () {
+        document.documentElement.classList.add("js");
+        try {
+          var saved = localStorage.getItem("npl-theme");
+          if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+        } catch (e) {}
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("reduced-motion");
+      })();
+    </script>
+    <title>Early Atlas, in development | North Peak Labs</title>
+    <meta name="description" content="Early Atlas is a free iPhone and iPad app in development. Parents lead about 10 calm minutes a day of early math and reading for ages 2 to 5." />
+    <link rel="canonical" href="https://northpeaklabs.studio/early-atlas/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="North Peak Labs" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101614" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Early Atlas, in development | North Peak Labs" />
+    <meta property="og:description" content="Early Atlas is a free iPhone and iPad app in development. Parents lead about 10 calm minutes a day of early math and reading for ages 2 to 5." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="North Peak Labs" />
+    <meta property="og:url" content="https://northpeaklabs.studio/early-atlas/" />
+    <meta property="og:image" content="https://northpeaklabs.studio/early-atlas/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Early Atlas, in development. You teach. It keeps track. A Today screen from the app in development sits beside the name." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Early Atlas, in development | North Peak Labs" />
+    <meta name="twitter:description" content="Early Atlas is a free iPhone and iPad app in development. Parents lead about 10 calm minutes a day of early math and reading for ages 2 to 5." />
+    <meta name="twitter:image" content="https://northpeaklabs.studio/early-atlas/og-image.png" />
+    <meta name="twitter:image:alt" content="Early Atlas, in development. You teach. It keeps track. A Today screen from the app in development sits beside the name." />
+    <link rel="icon" href="../favicon.ico" sizes="any" />
+    <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180" />
+    <link rel="preload" href="../fonts/newsreader-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" type="image/webp" href="screens/today-iphone-880.webp" imagesrcset="screens/today-iphone-440.webp 440w, screens/today-iphone-880.webp 880w" imagesizes="(min-width: 880px) 320px, 280px" fetchpriority="high" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="early-atlas.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://northpeaklabs.studio/#org",
+          "name": "North Peak Labs",
+          "legalName": "North Peak Labs, LLC",
+          "url": "https://northpeaklabs.studio/",
+          "email": "hello@northpeaklabs.studio",
+          "description": "Something big is coming from North Peak Labs: software factories as a service, and the future of automated software development.",
+          "logo": "https://northpeaklabs.studio/mark.png",
+          "image": "https://northpeaklabs.studio/og-image.png",
+          "founder": { "@id": "https://northpeaklabs.studio/#dejan" },
+          "sameAs": [
+            "https://github.com/Dejan992",
+            "https://www.linkedin.com/in/dejan-rajkovic"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://northpeaklabs.studio/#dejan",
+          "name": "Dejan Rajkovic",
+          "sameAs": [
+            "https://github.com/Dejan992",
+            "https://www.linkedin.com/in/dejan-rajkovic"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://northpeaklabs.studio/#website",
+          "url": "https://northpeaklabs.studio/",
+          "name": "North Peak Labs",
+          "publisher": { "@id": "https://northpeaklabs.studio/#org" },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://northpeaklabs.studio/early-atlas/#webpage",
+          "url": "https://northpeaklabs.studio/early-atlas/",
+          "name": "Early Atlas, in development | North Peak Labs",
+          "description": "Early Atlas is a free iPhone and iPad app in development. Parents lead about 10 calm minutes a day of early math and reading for ages 2 to 5.",
+          "isPartOf": { "@id": "https://northpeaklabs.studio/#website" },
+          "about": {
+            "@type": "Thing",
+            "name": "Early Atlas",
+            "description": "A free iPhone and iPad app in development that helps parents teach ages 2 to 5 early math and reading in about 10 calm minutes a day."
+          },
+          "publisher": { "@id": "https://northpeaklabs.studio/#org" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://northpeaklabs.studio/early-atlas/og-image.png",
+            "width": 1200,
+            "height": 630
+          },
+          "breadcrumb": { "@id": "https://northpeaklabs.studio/early-atlas/#breadcrumb" },
+          "dateModified": "2026-12-03",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://northpeaklabs.studio/early-atlas/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://northpeaklabs.studio/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Early Atlas",
+              "item": "https://northpeaklabs.studio/early-atlas/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://northpeaklabs.studio/early-atlas/#faq",
+          "url": "https://northpeaklabs.studio/early-atlas/#faq",
+          "isPartOf": { "@id": "https://northpeaklabs.studio/early-atlas/#webpage" },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is it free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is free while in development. What it costs later is not decided, and this page does not set a price."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which ages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Children ages 2 to 5. For 2- and 3-year-olds, a session is two or three short activities: counting real things, rhymes, and first sounds. Nothing is timed, and nothing is a worksheet. If your child is not interested, tap Not today and stop."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it use AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Version 1 has no AI. Your child never talks to a chatbot."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where is my child's data?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Progress is stored on your iPhone or iPad. There is no account, and North Peak Labs does not keep your child's records on a server. Copies exist only if your device's iCloud or computer backup is on (Apple's backup, which we can't read), or if you export a file. Test builds can send Apple crash reports; a later public release would send them only if Share With App Developers is on. Export and delete are in Settings, behind a parent gate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who makes it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "North Peak Labs, LLC, in Mesa, Arizona. The child in the screenshots, Mila, age 3, is fictional."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When can I get it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not yet. The first version is for iPhone and iPad. Testing with families comes later, and no date is set."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it replace preschool or a pediatrician?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. It does not replace preschool, a teacher, or a pediatrician. Not medical or developmental advice. Follow your pediatrician's guidance."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="nav-bar wrap">
+        <a class="wordmark" href="../">
+          <img src="../mark.png" width="43" height="36" alt="" />
+          <span class="wordmark-text">North Peak Labs</span>
+        </a>
+        <nav class="nav-links" id="page-nav" aria-label="On this page">
+          <a href="#how">How it works</a>
+          <a href="#methods">Methods</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#next">What's next</a>
+          <a href="#faq">Questions</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M14.5 3.1a8.8 8.8 0 1 0 6.4 13.6A8.2 8.2 0 0 1 14.5 3.1z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M12 4.2V2.5M12 21.5v-1.7M4.2 12H2.5M21.5 12h-1.7M6.1 6.1 4.9 4.9M19.1 19.1l-1.2-1.2M17.9 6.1l1.2-1.2M4.9 19.1l1.2-1.2"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+          </button>
+          <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="page-nav">
+            <span class="menu-icon" aria-hidden="true"></span>
+            <span class="sr-only">Menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="ea-hero">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="../">Home</a></li>
+              <li aria-current="page"><span data-app-name>Early Atlas</span></li>
+            </ol>
+          </nav>
+          <div class="ea-hero-grid">
+            <div>
+              <p class="kicker">For parents of children ages 2 to 5</p>
+              <h1>You teach.<br />It keeps track.</h1>
+              <p class="lede"><span data-app-name>Early Atlas</span> is a short math and reading session you lead at home, for about 10 calm minutes a day.</p>
+              <blockquote class="ea-pull">
+                <p>Many kids' apps are designed for a child to use alone. This one is designed for the two of you.</p>
+              </blockquote>
+              <p class="ea-badge">In development for iPhone and iPad</p>
+              <p class="ea-fine">Free while in development. What it costs later is not decided. No ads in the version in development, and no account.</p>
+              <p class="ea-disclaimer">Not medical or developmental advice. Follow your pediatrician's guidance.</p>
+            </div>
+            <figure class="ea-hero-shot">
+              <picture>
+                <source type="image/webp" srcset="screens/today-iphone-440.webp 440w, screens/today-iphone-880.webp 880w" sizes="(min-width: 880px) 320px, 280px" />
+                <img src="screens/today-iphone-880.png" width="880" height="1912" alt="iPhone Today screen from the app in development. Thursday, for the fictional child Mila, age 3. Warm-up is naming circles, triangles, and squares. The new step is a rhyme. Finish is rote counting to 5. A Start session button sits below." fetchpriority="high" />
+              </picture>
+              <figcaption>Today, on iPhone. From the app in development.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <section class="section" id="building" aria-labelledby="building-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Building</p>
+            <div>
+              <h2 id="building-title">A calm session you lead. The app keeps the record.</h2>
+              <p class="section-intro">It is a native app for iPhone and iPad, still in development, built by North Peak Labs, LLC in Mesa, Arizona. The child in the screenshots, Mila, age 3, is fictional. You sit together. The app gives you the words. Your child does the thinking.</p>
+            </div>
+          </div>
+          <ul class="ea-features">
+            <li>
+              <p class="num">01</p>
+              <h3>Words for you</h3>
+              <p>The app tells you what to say, and which objects to grab from the room. For math, the app suggests real objects first, then drawings, then numerals.</p>
+            </li>
+            <li>
+              <p class="num">02</p>
+              <h3>You tap what happened</h3>
+              <p>Got it, With help, Not yet, or Not today. There is nothing for your child to score, and no timer running on them.</p>
+            </li>
+            <li>
+              <p class="num">03</p>
+              <h3>A record of what is secure</h3>
+              <p>It keeps track of what held up and what to review. A skill counts as secure only after it holds up across several sessions, on different days.</p>
+            </li>
+            <li>
+              <p class="num">04</p>
+              <h3>About ten minutes, then stop</h3>
+              <p>Sessions are short on purpose. They stop at the time limit you set. The first set draws on number bonds, ten-frames, quick looks, and systematic phonics.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section band" id="screens" aria-labelledby="screens-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Screens</p>
+            <div>
+              <h2 id="screens-title">A look at the app in development.</h2>
+              <p class="section-intro">Screenshots from the app in development; details will change. The child in them is fictional: Mila, age 3.</p>
+            </div>
+          </div>
+          <!--
+            Captures from Dejan992/early-learning commit dc22598.
+            iPhone exports are 440 and 880 wide (full screens 880x1912). iPad Today is 774 and 1548 (1548x2064).
+            Settings is cropped above the About footer (880x1460), which said "no analytics, and no network."
+            iPhone progress has the sliced next-row dots under Cardinality removed (880x1792).
+            Not published: ipad/14-progress.png cuts off the last skill row.
+            Onboarding says ages 2 to 7, which this page does not.
+          -->
+          <ul class="ea-gallery">
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/today-iphone-440.webp 440w, screens/today-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/today-iphone-880.png" width="880" height="1912" alt="iPhone Today screen. Thursday, for the fictional child Mila, age 3. The plan is a shapes warm-up, a rhyme, and rote counting to 5, with a Start session button." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Today, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/five-frame-iphone-440.webp 440w, screens/five-frame-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/five-frame-iphone-880.png" width="880" height="1912" alt="iPhone five-frame activity titled Five dots. The skill is rote counting to 5. The parent line asks the child to draw five big dots and count from one to five. Buttons read Got it, With help, Not yet, and Not today." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Counting on a five-frame, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/number-bond-iphone-440.webp 440w, screens/number-bond-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/number-bond-iphone-880.png" width="880" height="1912" alt="iPhone number-bond activity titled A whole and two parts. The skill is composing to 5. The parent line says to draw 5 on top and two circles below that add to five." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>A number bond, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/ten-frame-iphone-440.webp 440w, screens/ten-frame-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/ten-frame-iphone-880.png" width="880" height="1912" alt="iPhone ten-frame activity titled Seven dots. The skill is count to 10. The parent line says to fill a ten-frame from the left, top row and then bottom row, and that the full frame is ten." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Counting on a ten-frame, on iPhone (for older children in the 2 to 5 range).</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/shapes-iphone-440.webp 440w, screens/shapes-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/shapes-iphone-880.png" width="880" height="1912" alt="iPhone shapes activity titled Circle, triangle, square. The parent line says to hand over a plate, a square book or napkin, and a paper triangle, and to name each one." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Circles, triangles, and squares, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/rhyme-iphone-440.webp 440w, screens/rhyme-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/rhyme-iphone-880.png" width="880" height="1912" alt="iPhone rhyme activity. Two cards read cat and hat. The parent line says to show two pictures, say both words, and let the child point to the pair that rhymes. The sample child is fictional." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Rhyme, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/letter-sound-iphone-440.webp 440w, screens/letter-sound-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/letter-sound-iphone-880.png" width="880" height="1912" alt="iPhone letter-sound activity titled Say the sound. The skill lists s, a, t, p, i, n. The parent line says to show a plain letter card with no picture, and to mix those sounds a few at a time." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>A letter-sound card, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/progress-iphone-440.webp 440w, screens/progress-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/progress-iphone-880.png" width="880" height="1792" alt="iPhone progress map for the fictional sample child. Stroke and fill show skill state, and the page says color does not. Rote counting to 5 is marked secure. Count to 10 is waiting on earlier steps. Cardinality is the last complete row." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Progress map, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/parent-gate-iphone-440.webp 440w, screens/parent-gate-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/parent-gate-iphone-880.png" width="880" height="1912" alt="iPhone parent gate. The heading is Grown-ups only. It asks the parent to enter the number one two three, with Face ID or passcode, before settings, export, or deleting data." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Parent gate, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/settings-iphone-440.webp 440w, screens/settings-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/settings-iphone-880.png" width="880" height="1460" alt="iPhone settings after the parent gate. The fictional sample child is named Mila, age 3. Screen time is 10 minutes each session and 20 minutes each day. Device backup, export data, and delete data are listed." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Settings, on iPhone.</figcaption>
+              </figure>
+            </li>
+            <li class="ea-wide">
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/today-ipad-774.webp 774w, screens/today-ipad-1548.webp 1548w" sizes="(min-width: 880px) 552px, calc(100vw - 2rem)" />
+                  <img src="screens/today-ipad-1548.png" width="1548" height="2064" alt="iPad Today screen. Thursday, for the fictional child Mila, age 3. The session lists a shapes warm-up, a rhyme, and rote counting to 5, with a Start session button." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Today, on iPad.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/today-dark-iphone-440.webp 440w, screens/today-dark-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/today-dark-iphone-880.png" width="880" height="1912" alt="iPhone Today screen in dark mode. Thursday, for the fictional child Mila, age 3. Finish is rote counting to 5. A Start session button sits below." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>Today, on iPhone, in dark mode.</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="ea-shot">
+                <picture>
+                  <source type="image/webp" srcset="screens/session-dark-iphone-440.webp 440w, screens/session-dark-iphone-880.webp 880w" sizes="(min-width: 880px) 268px, 46vw" />
+                  <img src="screens/session-dark-iphone-880.png" width="880" height="1912" alt="iPhone five-frame session in dark mode. The skill is rote counting to 5. The parent line is complete, and the buttons read Got it, With help, Not yet, and Not today. The illustration well stays light." loading="lazy" decoding="async" />
+                </picture>
+                <figcaption>A session, on iPhone, in dark mode.</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">A session</p>
+            <div>
+              <h2 id="how-title">A few short activities. About ten minutes at most.</h2>
+              <p class="section-intro">You sit together. The app gives you the words to say and the objects to grab. Your child does the thinking.</p>
+            </div>
+          </div>
+          <ul class="ea-steps">
+            <li>
+              <p class="num">1 · Warm up</p>
+              <h3>Start with a win</h3>
+              <p>A quick review of something your child already knows well.</p>
+            </li>
+            <li>
+              <p class="num">2 · New skill</p>
+              <h3>One small step</h3>
+              <p>Real objects first, then pictures, then numbers or letters when your child is ready. For 2- and 3-year-olds, that's 2 or 3 activities in all.</p>
+            </li>
+            <li>
+              <p class="num">3 · You tap</p>
+              <h3>What happened</h3>
+              <p>Got it, with help, not yet, or not today. There's nothing for your child to score.</p>
+            </li>
+            <li>
+              <p class="num">4 · Finish</p>
+              <h3>A calm close</h3>
+              <p>One line for you on what comes next time.</p>
+            </li>
+          </ul>
+          <div class="ea-rule">
+            <p>Sessions are designed to end on a success. Two "not yet" in a row and the app takes one step back: it makes one thing easier, then finishes with something your child already knows. "Not today" just means tired or not interested, and it never counts against anything. A skill counts as secure only after it holds up across several sessions, on different days, in different settings.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="methods" aria-labelledby="methods-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Methods</p>
+            <div>
+              <h2 id="methods-title">Methods with real research, and how strong it is.</h2>
+              <p class="section-intro">No single country has a magic method. Some techniques have research support, mostly from classrooms and school-age children, not from apps.</p>
+            </div>
+          </div>
+          <div class="ea-methods">
+            <article class="ea-method">
+              <p class="ea-origin">Singapore math</p>
+              <h3>Objects, then pictures, then symbols</h3>
+              <ul>
+                <li>Real objects first, then drawings, then numerals</li>
+                <li>Number bonds: 5 is 3 and 2</li>
+              </ul>
+              <div class="ea-evidence">
+                <p><strong>Evidence:</strong> a review recommends starting with concrete materials and fading to symbols (called "concreteness fading"), and notes that much of the evidence is indirect. The review covers mathematics and science. Most of the studies were with school-age children, and Singapore's classroom approach is a close cousin of what was studied, not the same thing.</p>
+              </div>
+              <p class="ea-cite">Source: Fyfe, McNeil, Son &amp; Goldstone (2014), <cite>Educational Psychology Review</cite>.</p>
+            </article>
+            <article class="ea-method">
+              <p class="ea-origin">China, Japan, Korea</p>
+              <h3>Numbers as tens and ones</h3>
+              <ul>
+                <li>Teen numbers said both ways: "ten-one" beside "eleven"</li>
+                <li>"Make ten" for 8 + 5, once totals to 10 are solid</li>
+              </ul>
+              <div class="ea-evidence">
+                <p><strong>Evidence:</strong> first-graders in China, Japan and Korea preferred tens-and-ones when building numbers with blocks. A study of U.S. and Chinese preschoolers found differences in learning to count, not in counting small sets. It's suggestive, not proof that language explains test scores. We save this for about age 5 and up, once counting to 10 is solid.</p>
+              </div>
+              <p class="ea-cite">Sources: Miura et al. (1988), <cite>Child Development</cite>; Miller, Smith, Zhu &amp; Zhang (1995), <cite>Psychological Science</cite>.</p>
+            </article>
+            <article class="ea-method">
+              <p class="ea-origin">Classrooms</p>
+              <h3>Ten-frames and quick looks</h3>
+              <ul>
+                <li>Five-frames and ten-frames</li>
+                <li>Seeing small amounts at a glance ("quick look")</li>
+                <li>Linear number-path board games</li>
+              </ul>
+              <div class="ea-evidence">
+                <p><strong>Evidence:</strong> a 2011 trial tested a teacher-led preschool curriculum built on learning trajectories, with teacher training, in low-resource schools. The curriculum group learned more mathematics than the control group. That trial did not test ten-frames or quick looks on their own. A 2013 follow-up of the same scale-up found that the advantage was smaller at the end of first grade without follow-through. Separate from that curriculum, linear number-path board games numbered 1 to 10 were tried with low-income preschoolers around age 4 to 5.</p>
+              </div>
+              <p class="ea-cite">Sources: Clements, Sarama, Spitler, Lange &amp; Wolfe (2011), <cite>Journal for Research in Mathematics Education</cite>; Clements, Sarama, Wolfe &amp; Spitler (2013), <cite>American Educational Research Journal</cite>; Siegler &amp; Ramani (2008), <cite>Developmental Science</cite>.</p>
+            </article>
+            <article class="ea-method">
+              <p class="ea-origin">U.S. reviews; Letters and Sounds</p>
+              <h3>Systematic phonics</h3>
+              <ul>
+                <li>Ages 2 to 4: sound games out loud, like rhymes and first sounds</li>
+                <li>Letter sounds in a fixed order, starting s, a, t, p, i, n</li>
+                <li>Short books that use only the letters already taught</li>
+              </ul>
+              <div class="ea-evidence">
+                <p><strong>Evidence:</strong> systematic phonics is one of the best-studied approaches in early reading. The large reviews are from the United States, and the bigger effects were in kindergarten and first grade, not later grades. England's Letters and Sounds programme starts with sound games, then letter sounds beginning s, a, t, p, i, n. That 2007 handbook was withdrawn in 2024. For 2- to 4-year-olds we stick to sound games out loud.</p>
+              </div>
+              <p class="ea-cite">Sources: National Reading Panel (2000); Ehri et al. (2001), <cite>Review of Educational Research</cite>; Letters and Sounds (Department for Education and Skills, 2007).</p>
+            </article>
+          </div>
+          <div class="ea-honest">
+            <p><strong>The app itself hasn't been studied. The research is about the techniques.</strong> Effects from any early program can fade if later learning doesn't build on them, which is why <span data-app-name>Early Atlas</span> is built around steady follow-through, not a sprint.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="privacy" aria-labelledby="privacy-title">
+        <div class="wrap ea-split">
+          <div>
+            <p class="kicker">Privacy</p>
+            <h2 id="privacy-title">Your child's progress stays with you.</h2>
+            <p class="section-intro">Progress is stored on your iPhone or iPad. There is no account, and North Peak Labs does not keep your child's records on a server. No ads in the version in development, and no analytics or tracking SDKs.</p>
+            <ul class="ea-list">
+              <li><span class="ea-dot" aria-hidden="true"></span><span>Copies exist only if your device's iCloud or computer backup is on (Apple's backup, which we can't read), or if you export a file.</span></li>
+              <li><span class="ea-dot" aria-hidden="true"></span><span>Test builds can send Apple crash reports. A later public release would send them only if Share With App Developers is on.</span></li>
+              <li><span class="ea-dot" aria-hidden="true"></span><span>No AI features in this version. Your child never talks to a chatbot.</span></li>
+              <li><span class="ea-dot" aria-hidden="true"></span><span>No ads in the version in development, and no analytics or tracking SDKs.</span></li>
+              <li><span class="ea-dot" aria-hidden="true"></span><span>No recordings, photos, or drawings of your child are collected.</span></li>
+              <li><span class="ea-dot" aria-hidden="true"></span><span>Export and delete are in Settings, behind a parent gate.</span></li>
+              <li><span class="ea-dot" aria-hidden="true"></span><span>This website is hosted on GitHub Pages, which may log visitors' IP addresses. We don't add analytics or cookies. Emailing us shares your email address with us.</span></li>
+            </ul>
+          </div>
+          <div>
+            <p class="kicker">On purpose</p>
+            <h2>Calm on purpose.</h2>
+            <p class="section-intro">Your attention is what makes this work, not points or noise. So we left those out.</p>
+            <ul class="ea-list">
+              <li><span class="ea-dash" aria-hidden="true"></span><span>No streaks to protect</span></li>
+              <li><span class="ea-dash" aria-hidden="true"></span><span>No coins, stickers, or leaderboards</span></li>
+              <li><span class="ea-dash" aria-hidden="true"></span><span>No ads in the version in development, and no pop-ups asking to keep playing</span></li>
+              <li><span class="ea-dash" aria-hidden="true"></span><span>No autoplay. Sessions stop at the time limit you set.</span></li>
+              <li><span class="ea-dot" aria-hidden="true"></span><span>A printable or household-object version of every activity</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="next" aria-labelledby="next-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Next</p>
+            <div>
+              <h2 id="next-title">An honest list. No dates.</h2>
+              <p class="section-intro">This is the order of the work, not a schedule. Nothing here is promised for a particular month.</p>
+            </div>
+          </div>
+          <ol class="ea-roadmap">
+            <li><strong>iPhone and iPad first.</strong> The version in development is for those two. It is not available to download.</li>
+            <li><strong>Testing with families later.</strong> A TestFlight round comes after the app is ready for people outside the building. There is no link for that yet.</li>
+            <li><strong>More skills in reading and math.</strong> The first set is a start. Later sessions add to it.</li>
+            <li><strong>No date on any of this.</strong> When something is ready to try, this page will say so.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Questions</p>
+            <div>
+              <h2 id="faq-title">Frequently asked</h2>
+            </div>
+          </div>
+          <div class="ea-faq">
+            <div class="faq-item">
+              <h3>Is it free?</h3>
+              <p>It is free while in development. What it costs later is not decided, and this page does not set a price.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Which ages?</h3>
+              <p>Children ages 2 to 5. For 2- and 3-year-olds, a session is two or three short activities: counting real things, rhymes, and first sounds. Nothing is timed, and nothing is a worksheet. If your child is not interested, tap Not today and stop.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Does it use AI?</h3>
+              <p>No. Version 1 has no AI. Your child never talks to a chatbot.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Where is my child's data?</h3>
+              <p>Progress is stored on your iPhone or iPad. There is no account, and North Peak Labs does not keep your child's records on a server. Copies exist only if your device's iCloud or computer backup is on (Apple's backup, which we can't read), or if you export a file. Test builds can send Apple crash reports; a later public release would send them only if Share With App Developers is on. Export and delete are in Settings, behind a parent gate.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Who makes it?</h3>
+              <p>North Peak Labs, LLC, in Mesa, Arizona. The child in the screenshots, Mila, age 3, is fictional.</p>
+            </div>
+            <div class="faq-item">
+              <h3>When can I get it?</h3>
+              <p>Not yet. The first version is for iPhone and iPad. Testing with families comes later, and no date is set.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Does it replace preschool or a pediatrician?</h3>
+              <p>No. It does not replace preschool, a teacher, or a pediatrician. Not medical or developmental advice. Follow your pediatrician's guidance.</p>
+            </div>
+          </div>
+          <p class="section-intro">There is no mailing list and nothing to sign up for. A privacy policy is not published yet, so this page does not collect an email.</p>
+          <p><a class="ea-contact" href="mailto:hello@northpeaklabs.studio">Questions? Contact North Peak Labs</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ea-footer">
+      <div class="wrap footer-inner">
+        <p class="ea-disclaimer">Not medical or developmental advice. Follow your pediatrician's guidance.</p>
+        <div class="ea-footer-row">
+          <p class="footer-copy">Made by North Peak Labs, LLC. <span data-app-name>Early Atlas</span> is a working name.</p>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="../">North Peak Labs home</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll("[data-app-name]").forEach(function (el) {
+        el.textContent = window.APP_NAME;
+      });
+    </script>
+    <script>
+      (function () {
+        var header = document.querySelector(".site-header");
+        var themeButton = document.querySelector(".theme-toggle");
+        var menuButton = document.querySelector(".menu-toggle");
+        var nav = document.getElementById("page-nav");
+        var root = document.documentElement;
+
+        function onScroll() {
+          if (header) header.classList.toggle("is-scrolled", window.scrollY > 4);
+        }
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+
+        function appliedTheme() {
+          var explicit = root.getAttribute("data-theme");
+          if (explicit === "light" || explicit === "dark") return explicit;
+          return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        function syncThemeControls() {
+          if (!themeButton) return;
+          var next = appliedTheme() === "dark" ? "light" : "dark";
+          themeButton.setAttribute("aria-label", "Switch to " + next + " theme");
+        }
+        function setThemeColor(theme) {
+          document.querySelectorAll('meta[name="theme-color"]').forEach(function (node) { node.remove(); });
+          var meta = document.createElement("meta");
+          meta.setAttribute("name", "theme-color");
+          meta.setAttribute("content", theme === "dark" ? "#101614" : "#f4f1ea");
+          document.head.appendChild(meta);
+        }
+        syncThemeControls();
+        if (root.getAttribute("data-theme")) setThemeColor(appliedTheme());
+        if (themeButton) {
+          themeButton.addEventListener("click", function () {
+            var next = appliedTheme() === "dark" ? "light" : "dark";
+            root.setAttribute("data-theme", next);
+            try { localStorage.setItem("npl-theme", next); } catch (e) {}
+            setThemeColor(next);
+            syncThemeControls();
+          });
+        }
+        window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
+          if (!root.getAttribute("data-theme")) syncThemeControls();
+        });
+
+        function closeMenu() {
+          if (!nav || !menuButton) return;
+          nav.classList.remove("is-open");
+          menuButton.setAttribute("aria-expanded", "false");
+          document.body.classList.remove("nav-locked");
+        }
+        if (menuButton && nav) {
+          menuButton.addEventListener("click", function () {
+            var open = nav.classList.toggle("is-open");
+            menuButton.setAttribute("aria-expanded", open ? "true" : "false");
+            document.body.classList.toggle("nav-locked", open);
+          });
+          nav.addEventListener("click", function (event) {
+            if (event.target.closest("a")) closeMenu();
+          });
+          document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") closeMenu();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
