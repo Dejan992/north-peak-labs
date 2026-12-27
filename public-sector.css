@@ -6,3 +6,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 /* Contrast refinements from the axe accessibility audit. */
 .workflow-controls button>span:first-child{color:#4b6757}.workflow-controls button[aria-pressed=true]>span{color:#bcf37c}.expert-card>div>span:last-child{color:#375f42}
+
+/* Keep published email links legible at narrow viewport widths. */
+.contact-actions a[href^="mailto:"],.footer a[href^="mailto:"]{overflow-wrap:anywhere;min-width:0}.footer a[href^="mailto:"]{text-decoration:underline;text-underline-offset:3px}
