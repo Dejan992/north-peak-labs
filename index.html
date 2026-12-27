@@ -1,185 +1,25 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>North Peak Labs — Security evidence for AI agents</title>
-    <meta name="description" content="Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer." />
-    <link rel="canonical" href="https://northpeaklabs.studio/" />
-    <meta name="robots" content="index, follow" />
-    <meta name="author" content="North Peak Labs" />
-    <meta name="google-site-verification" content="gvaEY32qJc1qwaP7-pYh64ipRtgOFbgGZ_pUyJgfM-o" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#071413" />
-    <meta property="og:title" content="North Peak Labs — Security evidence for AI agents" />
-    <meta property="og:description" content="Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer." />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:site_name" content="North Peak Labs" />
-    <meta property="og:url" content="https://northpeaklabs.studio/" />
-    <meta property="og:image" content="https://northpeaklabs.studio/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="North Peak Labs. Agents move fast. Defense should too." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="North Peak Labs — Security evidence for AI agents" />
-    <meta name="twitter:description" content="Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer." />
-    <meta name="twitter:image" content="https://northpeaklabs.studio/og-image.png" />
-    <meta name="twitter:image:alt" content="North Peak Labs. Agents move fast. Defense should too." />
-    <link rel="icon" href="favicon.ico" sizes="any" />
-    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
-    <link rel="preload" href="fonts/newsreader-500-italic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="home.css" />
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://northpeaklabs.studio/#org",
-          "name": "North Peak Labs",
-          "legalName": "North Peak Labs, LLC",
-          "url": "https://northpeaklabs.studio/",
-          "email": "hello@northpeaklabs.studio",
-          "description": "Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer.",
-          "logo": "https://northpeaklabs.studio/mark.png",
-          "image": "https://northpeaklabs.studio/og-image.png",
-          "founder": { "@id": "https://northpeaklabs.studio/#dejan" },
-          "sameAs": [
-            "https://github.com/Dejan992",
-            "https://www.linkedin.com/in/dejan-rajkovic"
-          ]
-        },
-        {
-          "@type": "Person",
-          "@id": "https://northpeaklabs.studio/#dejan",
-          "name": "Dejan Rajkovic",
-          "sameAs": [
-            "https://github.com/Dejan992",
-            "https://www.linkedin.com/in/dejan-rajkovic"
-          ]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://northpeaklabs.studio/#website",
-          "url": "https://northpeaklabs.studio/",
-          "name": "North Peak Labs",
-          "description": "Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer.",
-          "publisher": { "@id": "https://northpeaklabs.studio/#org" },
-          "inLanguage": "en-US"
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://northpeaklabs.studio/#webpage",
-          "url": "https://northpeaklabs.studio/",
-          "name": "North Peak Labs — Security evidence for AI agents",
-          "description": "Explore how an AI assistant could check software advisories against deployed packages and bring evidence to a human reviewer.",
-          "isPartOf": { "@id": "https://northpeaklabs.studio/#website" },
-          "about": { "@id": "https://northpeaklabs.studio/#org" },
-          "mainEntity": { "@id": "https://northpeaklabs.studio/#org" },
-          "primaryImageOfPage": "https://northpeaklabs.studio/og-image.png",
-          "dateModified": "2026-12-23",
-          "inLanguage": "en-US"
-        }
-      ]
-    }
-    </script>
-    <script defer src="home.js"></script>
-  </head>
-  <body>
-    <a class="skip" href="#main">Skip to content</a>
-    <header>
-      <a class="brand" href="/">
-        <svg width="39" height="34" viewBox="0 0 42 34" aria-hidden="true">
-          <path fill="#c2ff78" d="M0 30 16 3l6 10-4 7-2-4-8 14zm14 0L29 5l13 25h-8l-5-12-7 12z" />
-        </svg>
-        North Peak Labs
-      </a>
-      <a class="method-link" href="#method">How it works</a>
-      <a class="method-link" href="/consulting/">Consulting</a>
-      <a class="btn" href="mailto:hello@northpeaklabs.studio?subject=Design%20partner">Join the pilot ↗</a>
-    </header>
-
-    <main id="main" tabindex="-1">
-      <section class="hero">
-        <canvas aria-hidden="true"></canvas>
-        <small><span class="dot" aria-hidden="true"></span> Defensive AI <span>/</span> In development</small>
-        <h1>Agents move fast.<br /><em>Defense should too.</em></h1>
-        <p>Give your AI assistant the evidence to answer one urgent question. Does this security alert affect the software we actually run?</p>
-        <div class="hero-actions">
-          <a href="#demo" class="btn primary">Try the interactive demo ↓</a>
-          <a class="method-link" href="#method">How it works</a>
-        </div>
-      </section>
-
-      <section id="demo" aria-labelledby="demo-title">
-        <small>01 <span>/</span> Simulated workflow</small>
-        <h2 id="demo-title">One alert. Three possible answers.</h2>
-        <p>Change the installed version to see how the assessment changes. All examples are fictional and run in this browser.</p>
-        <noscript><p>Enable JavaScript to try the interactive demo.</p></noscript>
-        <div class="panel" hidden>
-          <div class="row package">
-            <label for="pkg">Installed package</label>
-            <select id="pkg">
-              <option>Atlas 2.3.1</option>
-              <option>Atlas 2.3.4</option>
-              <option>Atlas 2.3.1 · custom build</option>
-            </select>
-          </div>
-          <div class="flow" role="group" aria-label="Demo steps">
-            <button><span>01</span> Ask</button>
-            <button><span>02</span> Check</button>
-            <button><span>03</span> Assess</button>
-            <button><span>04</span> Review</button>
-          </div>
-          <article aria-live="polite" aria-atomic="true">
-            <small></small>
-            <h3></h3>
-            <p></p>
-          </article>
-          <div class="row controls">
-            <button id="back" disabled>← Back</button>
-            <button id="next" class="primary">Check evidence →</button>
-          </div>
-        </div>
-      </section>
-
-      <section id="method" aria-labelledby="method-title">
-        <small>02 <span>/</span> Proposed integration</small>
-        <h2 id="method-title">Keep your assistant.</h2>
-        <div class="grid">
-          <div>
-            <h3>Connect once</h3>
-            <p>Use a read-only API from your product or an MCP tool in a compatible assistant. Share approved package metadata and an advisory ID.</p>
-          </div>
-          <div>
-            <h3>Trace the answer</h3>
-            <p>Compare version ranges with vendor guidance. Surface the source and flag custom builds that need more evidence.</p>
-          </div>
-          <div>
-            <h3>Keep human review</h3>
-            <p>Bring the assessment back to the existing ticket. Your team decides what to patch and when to close it.</p>
-          </div>
-        </div>
-        <a class="btn primary" href="mailto:hello@northpeaklabs.studio?subject=Pilot%20discussion">Discuss a pilot ↗</a>
-      </section>
-      <section aria-labelledby="advisory-title">
-        <small>03 <span>/</span> Advisory services</small>
-        <h2 id="advisory-title">Public-sector technology consulting.</h2>
-        <p>Independent cloud modernization and responsible AI architecture advice for government teams. Based in Mesa, Arizona.</p>
-        <div class="hero-actions" style="margin-top: 24px">
-          <a class="btn" href="/consulting/">Explore consulting services ↗</a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <span>© North Peak Labs LLC</span>
-      <a href="/consulting/">Consulting ↗</a>
-      <a href="/self-hosting-llms-kubernetes/">Writing ↗</a>
-      <a href="mailto:hello@northpeaklabs.studio">hello@northpeaklabs.studio</a>
-    </footer>
-  </body>
-</html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Government Cloud &amp; AI Consulting | North Peak Labs</title><meta name="description" content="Arizona-based government IT consulting firm for AWS cloud modernization, AI platform engineering, FinOps and fractional architecture. Serving public agencies and prime contractors nationwide.">
+<link rel="canonical" href="https://northpeaklabs.studio/"><meta name="robots" content="index, follow">
+<meta name="author" content="North Peak Labs"><meta name="google-site-verification" content="gvaEY32qJc1qwaP7-pYh64ipRtgOFbgGZ_pUyJgfM-o">
+<meta name="theme-color" content="#071c20"><meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Government Cloud &amp; AI Consulting | North Peak Labs"><meta property="og:description" content="Arizona-based government IT consulting firm for AWS cloud modernization, AI platform engineering, FinOps and fractional architecture. Serving public agencies and prime contractors nationwide."><meta property="og:type" content="website"><meta property="og:url" content="https://northpeaklabs.studio/"><meta property="og:site_name" content="North Peak Labs"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://northpeaklabs.studio/government-og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="North Peak Labs — Government cloud and AI modernization">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Government Cloud &amp; AI Consulting | North Peak Labs"><meta name="twitter:description" content="Arizona-based government IT consulting firm for AWS cloud modernization, AI platform engineering, FinOps and fractional architecture. Serving public agencies and prime contractors nationwide."><meta name="twitter:image" content="https://northpeaklabs.studio/government-og.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/public-sector.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://northpeaklabs.studio/#org","name":"North Peak Labs","legalName":"North Peak Labs LLC","url":"https://northpeaklabs.studio/","logo":"https://northpeaklabs.studio/mark.png","description":"Founder-led cloud modernization, AI platform engineering and technical advisory for public-sector organizations and government contractors.","areaServed":{"@type":"Country","name":"United States"},"founder":{"@id":"https://northpeaklabs.studio/#dejan"},"location":{"@type":"Place","name":"Mesa, Arizona, United States"}},{"@type":"Person","@id":"https://northpeaklabs.studio/#dejan","name":"Dejan Rajkovic","jobTitle":"Founder and AI platform engineer","sameAs":["https://www.linkedin.com/in/dejan-rajkovic","https://github.com/Dejan992"]},{"@type":"WebSite","@id":"https://northpeaklabs.studio/#website","url":"https://northpeaklabs.studio/","name":"North Peak Labs","publisher":{"@id":"https://northpeaklabs.studio/#org"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://northpeaklabs.studio/#webpage","url":"https://northpeaklabs.studio/","name":"Government Cloud & AI Consulting | North Peak Labs","description":"Arizona-based government IT consulting firm for AWS cloud modernization, AI platform engineering, FinOps and fractional architecture. Serving public agencies and prime contractors nationwide.","isPartOf":{"@id":"https://northpeaklabs.studio/#website"},"about":{"@id":"https://northpeaklabs.studio/#org"},"inLanguage":"en-US","dateModified":"2026-12-27"}]}</script>
+<script src="/public-sector.js" defer></script>
+</head><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav"><a class="brand" href="/" aria-label="North Peak Labs home"><svg viewBox="0 0 42 34" width="38" height="31" aria-hidden="true"><path fill="currentColor" d="M0 30 16 3l6 10-4 7-2-4-8 14zm14 0L29 5l13 25h-8l-5-12-7 12z"/></svg><span>North Peak <span>Labs</span></span></a><nav aria-label="Main navigation" class="nav-links"><a href="/#services">Services</a><a href="/#approach">Approach</a><a href="/#contracting">Contracting</a><a href="/research/defensive-ai/">Research</a></nav><a class="button button-outline nav-cta" href="/#contact">Discuss a project <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></header>
+<main id="main">
+<section class="hero dark"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow light"><span class="status-dot"></span> GOVERNMENT TECHNOLOGY CONSULTING <span class="eyebrow-divider">/</span> U.S. REMOTE DELIVERY</p><h1>Government cloud<br class="desktop-break"> &amp; AI modernization.<br><em>Built for public service.</em></h1><p class="hero-description">Independent architecture, engineering and technical advisory for public-sector teams and government prime contractors. Move from uncertain requirements to secure, defensible technology decisions.</p><div class="hero-actions"><a class="button button-primary" href="#contact">Discuss a government project <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="button button-secondary" href="/consulting/capability-statement.pdf" download>Capability statement <span class="file-label">PDF ↓</span></a></div><div class="hero-proof"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Founder-led technical work</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Mesa, Arizona · Nationwide</span></div></div>
+<div class="hero-art" aria-label="Illustrative framework: mission needs, architecture, implementation, evidence and oversight"><div class="art-top"><span><i></i> NORTH PEAK / DELIVERY MODEL</span><span>01—04</span></div><div class="diagram-lines" aria-hidden="true"></div><div class="mission-node"><span class="node-kicker">MISSION INPUT</span><strong>Public-sector priorities</strong><span>Service · Security · Cost</span></div><div class="split-line" aria-hidden="true"></div><div class="diagram-row"><div class="diagram-node"><span class="icon-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18h12a5 5 0 0 0 .2-10 7 7 0 0 0-13.1 2A4 4 0 0 0 6 18Z"/><path d="M12 12v7m-3-3 3 3 3-3"/></svg></span><strong>Cloud</strong><span>Modernize</span></div><div class="diagram-node"><span class="icon-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><path d="M9 10h6m-6 4h6"/></svg></span><strong>AI / Data</strong><span>Evaluate</span></div><div class="diagram-node"><span class="icon-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3h12V9m-6 3v3"/></svg></span><strong>Architecture</strong><span>Design</span></div></div><div class="merge-line" aria-hidden="true"></div><div class="evidence-node"><span class="node-kicker"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 6-8 9-8 9s-8-3-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg> EVIDENCE &amp; CONTROL</span><strong>Documented decisions</strong><div class="evidence-chips"><span>Risks</span><span>Roadmap</span><span>Acceptance</span></div></div><div class="art-bottom"><span><i></i> Human review remains in the loop</span><span>ILLUSTRATIVE</span></div></div></div></section>
+<div class="audience-band"><div class="wrap audience-grid"><div><span class="mono">WHO WE SUPPORT</span><strong>Public-sector missions</strong></div><span>Federal agencies</span><span>State &amp; local government</span><span>Public education</span><span>Government prime contractors</span></div></div>
+<section id="services" class="section wrap"><div class="section-heading"><div><p class="eyebrow">01 / CAPABILITIES</p><h2>Practical engineering.<br>Strategic perspective.</h2></div><p>From an independent assessment to a larger modernization workstream, we scope the right capabilities to your mission, procurement route and delivery requirements.</p></div><div class="services-grid"><a class="service-card" href="/services/cloud-modernization/"><div class="card-top"><span class="icon-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18h12a5 5 0 0 0 .2-10 7 7 0 0 0-13.1 2A4 4 0 0 0 6 18Z"/><path d="M12 12v7m-3-3 3 3 3-3"/></svg></span><span class="mono">01 / CAPABILITY</span></div><h3>Cloud modernization & FinOps</h3><p>Move critical workloads with an evidence-backed migration plan and financial guardrails.</p><div class="service-tags">Workload assessment · AWS architecture · cost governance</div><span class="card-link">Explore capability <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a><a class="service-card" href="/services/responsible-ai/"><div class="card-top"><span class="icon-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><path d="M9 10h6m-6 4h6"/></svg></span><span class="mono">02 / CAPABILITY</span></div><h3>AI platforms & governance</h3><p>Introduce useful, measurable AI with data controls, evaluation and human oversight.</p><div class="service-tags">AI readiness · LLM architecture · evaluation</div><span class="card-link">Explore capability <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a><a class="service-card" href="/services/architecture-advisory/"><div class="card-top"><span class="icon-box"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3h12V9m-6 3v3"/></svg></span><span class="mono">03 / CAPABILITY</span></div><h3>Architecture & delivery advisory</h3><p>Add senior technical judgment to high-stakes decisions, modernization programs and implementation.</p><div class="service-tags">Fractional architecture · DevSecOps · delivery assurance</div><span class="card-link">Explore capability <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a></div></section>
+<section id="approach" class="section method-bg"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">02 / OUR APPROACH</p><h2>From ambiguity<br>to accountable delivery.</h2></div><p>Explore an illustrative project workflow. Each stage produces a tangible artifact for stakeholder review. This is a proposed delivery method, not a record of prior contracts.</p></div><div class="workflow"><div class="workflow-controls" aria-label="Project stages"><button type="button" aria-pressed="true" data-step="0"><span>01</span> Discover <span class="stage-mark">↗</span></button><button type="button" aria-pressed="false" data-step="1"><span>02</span> Design <span class="stage-mark">↗</span></button><button type="button" aria-pressed="false" data-step="2"><span>03</span> Validate <span class="stage-mark">↗</span></button><button type="button" aria-pressed="false" data-step="3"><span>04</span> Deliver <span class="stage-mark">↗</span></button></div><div class="workflow-content" aria-live="polite"><div><p class="mono" id="stage-label">STAGE 01 · DISCOVERY</p><h3 id="stage-title">Start with the mission, not a vendor.</h3><p id="stage-description">Map the current environment, service priorities, technical constraints and approved evidence. Build a common view of what matters before recommending a direction.</p><div class="stage-output"><span>DELIVERABLE</span><strong id="stage-output">Current-state assessment + decision criteria</strong></div></div><div class="workflow-checklist"><span class="mono">REVIEW CHECKPOINTS</span><ul id="stage-checks"><li>Stakeholder objectives</li><li>Workload and data inventory</li><li>Security and procurement constraints</li></ul><div class="stage-progress"><span id="progress-label">01 / 04</span><progress id="stage-progress" max="4" value="1">1 of 4</progress></div></div></div></div><noscript><p class="noscript">Delivery stages: Discover (assessment), Design (target architecture and options), Validate (evaluation and risk review), Deliver (implementation roadmap and handoff).</p></noscript></div></section>
+<section id="contracting" class="section wrap"><div class="section-heading"><div><p class="eyebrow">03 / GOVERNMENT CONTRACTING</p><h2>Built around the<br>way government buys.</h2></div><p>We work through the appropriate procurement mechanism and agreed scope. We do not bypass competition, imply contract vehicle access we do not hold, or claim blanket security certifications.</p></div><div class="contract-grid"><article><span class="mono">FOR AGENCIES</span><h3>Direct consulting engagements</h3><p>Fixed-scope assessments, architecture workstreams, implementation oversight or longer programs. Specific scope, staffing, pricing and acceptance criteria are documented in a written proposal and reviewed under the applicable procurement process.</p><a class="text-link" href="#contact">Discuss an agency requirement <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article><article><span class="mono">FOR PRIME CONTRACTORS</span><h3>Specialist delivery &amp; teaming</h3><p>North Peak can support approved subcontracting and teaming arrangements with senior cloud and AI platform expertise. Responsibilities, authorized system access, flow-downs and workshare are established before delivery.</p><a class="text-link" href="#contact">Discuss a teaming opportunity <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article></div><div class="trust-strip"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 6-8 9-8 9s-8-3-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg> <strong>Security and governance</strong></span><p>Requirements differ by agency and contract. We identify applicable controls, access boundaries, privacy and AI governance obligations during scoping; we use approved systems and keep human review in the process.</p><a class="text-link" href="/services/responsible-ai/">Our approach <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></section>
+<section class="section expertise-bg"><div class="wrap expertise-grid"><div><p class="eyebrow">04 / FOUNDER-LED</p><h2>Technical depth.<br>Clear communication.</h2><p>North Peak Labs is led by Dejan Rajkovic, an AI platform engineer with experience across cloud infrastructure, machine learning systems, automation and platform design.</p><p>We bring hands-on technical experience into architecture decisions, implementation planning and independent technical review. Prior individual experience is not represented as North Peak Labs government past performance.</p><a class="text-link" href="https://www.linkedin.com/in/dejan-rajkovic" rel="noopener noreferrer">Connect with Dejan <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div><div class="expert-card"><span class="mono">ENGINEERING DISCIPLINES</span><div><span>Cloud-native architecture</span><span>01</span></div><div><span>AI and machine learning infrastructure</span><span>02</span></div><div><span>DevSecOps and automation</span><span>03</span></div><div><span>Technical strategy &amp; delivery</span><span>04</span></div><span class="mono card-foot">EVIDENCE-LED. MISSION-FOCUSED.</span></div></div></section>
+<section class="section wrap research" id="research"><div><p class="eyebrow">05 / RESEARCH</p><h2>Engineering safer AI.</h2><p>Our separate defensive AI research explores ways to provide source evidence for software advisories inside AI-assisted workflows. Explore the interactive, fictional proof of concept. It is a research demo, not a deployed product or client system.</p><a class="button button-dark" href="/research/defensive-ai/">Explore the research demo <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div><div class="research-art" aria-hidden="true"><div class="research-code"><span>NP-17 / SIMULATED ADVISORY</span><strong>Evidence before action.</strong><div><i></i><code>compare.version_range()</code></div><div><i></i><code>surface.source()</code></div><div><i></i><code>require.human_review()</code></div></div></div><span id="demo" class="anchor"></span><span id="method" class="anchor"></span></section>
+<section id="contact" class="contact-block"><div class="wrap contact-inner"><div><p class="eyebrow light">06 / CONTACT</p><h2>Let's make your next<br>decision a better one.</h2><p>Tell us the mission, the problem and the outcome you need. We can discuss whether a scoped advisory engagement, implementation workstream or teaming arrangement fits.</p></div><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/dejan-rajkovic" rel="noopener noreferrer">Connect with our founder <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="button button-secondary" href="/consulting/capability-statement.pdf" download>Capability statement <span class="file-label">PDF ↓</span></a><p class="contact-note">For active solicitations, use the designated procurement channel. Please do not send sensitive agency information through social messaging.</p></div></div></section>
+</main><footer class="footer"><div class="wrap footer-grid"><div><a class="brand" href="/"><svg viewBox="0 0 42 34" width="38" height="31" aria-hidden="true"><path fill="currentColor" d="M0 30 16 3l6 10-4 7-2-4-8 14zm14 0L29 5l13 25h-8l-5-12-7 12z"/></svg><span>North Peak <span>Labs</span></span></a><p>Independent technology advisory for public-sector missions.<br>Mesa, Arizona · Serving the United States remotely.</p></div><div><h2>Capabilities</h2><a href="/services/cloud-modernization/">Cloud modernization</a><a href="/services/responsible-ai/">Responsible AI</a><a href="/services/architecture-advisory/">Architecture advisory</a></div><div><h2>Resources</h2><a href="/consulting/capability-statement.pdf" download>Capability statement (PDF)</a><a href="/research/defensive-ai/">Defensive AI research</a><a href="/self-hosting-llms-kubernetes/">Technical writing</a></div><div><h2>Connect</h2><a href="/#contact">Project inquiries</a><a href="https://www.linkedin.com/in/dejan-rajkovic" rel="noopener noreferrer">Founder on LinkedIn</a></div></div><div class="wrap footer-bottom"><span>© 2026 North Peak Labs LLC</span><span>Independent consulting firm. Not affiliated with any government agency.</span></div></footer></body></html>
