@@ -1,0 +1,23 @@
+.consult-hero { padding: clamp(68px, 11vw, 145px) 0; }
+.consult-hero h1 { max-width: 950px; }
+.consult-hero p { max-width: 670px; margin-bottom: 28px; font-size: clamp(1.05rem, 2vw, 1.28rem); }
+.consulting .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 30px 0 22px; }
+.service-card { background: #0c1f1c; border: 1px solid var(--line); border-radius: 13px; padding: clamp(20px, 3vw, 32px); }
+.service-card small { min-height: 2.4em; display: block; }
+.service-card h3 { margin-top: 16px; font-size: clamp(1.4rem, 2.3vw, 1.85rem); }
+.service-card p, .service-card li { font-size: .96rem; color: var(--muted); }
+.service-card ul { padding-left: 1.15rem; margin: 20px 0 0; }
+.service-card li { margin: 9px 0; padding-left: 4px; }
+.service-card li::marker { color: var(--lime); }
+.consulting .scope-note { max-width: 800px; font-size: .9rem; }
+.consulting .contact-actions { margin-top: 26px; }
+.consulting .method-link { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 780px) {
+  .consulting .service-grid { grid-template-columns: 1fr; gap: 12px; }
+  .service-card small { min-height: 0; }
+  .consult-hero h1 { text-wrap: wrap; }
+}
+@media (max-width: 400px) {
+  .consulting header .btn { padding: 8px; font-size: .8rem; }
+  .consulting .hero-actions a { max-width: 100%; }
+}
