@@ -24,7 +24,7 @@ Run `python3 -m http.server 8765` from the repository root.
 
 ## Contact & truthful representation
 
-Use the established founder LinkedIn URL as the working contact channel until the company email is provisioned and send/receive verified. No company-level government past performance, procurement vehicle, status, clearance or certification is asserted without confirmation. No private bid documents are included.
+Use the verified company email hello@northpeaklabs.studio and the company LinkedIn page https://www.linkedin.com/company/north-peak-labs-llc/ for business inquiries. Founder and technical-author links remain personal profile links. No company-level government past performance, procurement vehicle, status, clearance or certification is asserted without confirmation. No private bid documents are included.
 
 ## Search
 
