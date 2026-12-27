@@ -11,3 +11,5 @@ The interactive demo compares three fictional Atlas builds with bulletin NP-17. 
 ## Pages
 - [Home](https://northpeaklabs.studio/) includes the [interactive advisory demo](https://northpeaklabs.studio/#demo).
 - [Self-hosting LLMs on Kubernetes vs paying per token](https://northpeaklabs.studio/self-hosting-llms-kubernetes/): a decision checklist. Illustrative cost math, not client results.
+
+- [Public-sector technology advisory](https://northpeaklabs.studio/consulting/): independent cloud and AI architecture assessments and fractional advisory.

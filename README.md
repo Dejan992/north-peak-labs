@@ -36,6 +36,7 @@ The Google Search Console verification meta tag on the home page stays as it is.
 ## What is on the site
 
 - `index.html` — interactive advisory demo. The home page uses `home.css` and `home.js` for the layout, demo and mountain graphic.
+- `consulting/index.html` — public-sector cloud and AI advisory services, styled with `home.css` and `consulting/consulting.css`.
 - `self-hosting-llms-kubernetes/index.html` — decision checklist for a per-token LLM API versus self-hosting on Kubernetes. Linked from the home page footer as “Writing”.
 - `404.html` — branded not-found page, `noindex`.
 - `assets/` — portrait from the previous home page, kept in the repository and not linked.
