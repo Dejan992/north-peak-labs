@@ -6,68 +6,48 @@ const next = document.querySelector("#next");
 let currentStep = 0;
 
 const scenarios = {
-  "Atlas 2.3.1": {
-    assessment: "Affected by version",
-    evidence: "Atlas 2.3.1 falls inside the published range. This alone does not establish runtime exposure.",
-    decision: "Review the upgrade",
-    action: "Check compatibility and test the fixed version before approving a change."
-  },
-  "Atlas 2.3.4": {
-    assessment: "Outside the affected range",
-    evidence: "Atlas 2.3.4 includes the fix described in NP-17. This assessment covers only this bulletin.",
-    decision: "Verify the deployment",
-    action: "Confirm the inventory matches production before closing the ticket."
-  },
-  "Atlas 2.3.1 · custom build": {
-    assessment: "Insufficient evidence",
-    evidence: "A custom build may contain a backported fix. The version number alone cannot resolve this alert.",
-    decision: "Request the patch record",
-    action: "Keep the ticket open until the maintainer confirms whether the fix was applied."
-  }
+  checkout: [
+    ["Checkout uses an affected version", "The agent matched Atlas 2.3.1 in the checkout lockfile to a new vendor advisory. No one had to open a ticket or ask about a CVE."],
+    ["Production inventory confirms the match", "The deployed checkout service also runs the standard Atlas 2.3.1 build. The vendor lists 2.3.4 as the first fixed version."],
+    ["The patch passed checkout tests", "The agent changed one dependency in an isolated copy. Sign-in, cart and payment tests passed. Your release policy preapproved this patch after all required checks passed."],
+    ["Checkout patched and verified", "Your release workflow deployed Atlas 2.3.4. The agent confirmed the running version and repeated the checkout health check. Your morning report includes the change and test results. No action needed."]
+  ],
+  billing: [
+    ["Billing uses Atlas too", "A new vendor advisory triggered a check of the billing service. The agent found Atlas 2.3.4 in its lockfile."],
+    ["Billing already has the fix", "The deployed version matches the lockfile. The vendor lists 2.3.4 as the first fixed release."],
+    ["No patch needed", "The agent recorded the installed version and skipped the update. It opened no pull request and triggered no deployment."],
+    ["Billing left unchanged", "The routine report records why this advisory does not apply. No interruption for the on-call engineer."]
+  ],
+  reports: [
+    ["Reporting uses a custom build", "The agent found Atlas 2.3.1 in the reporting inventory when a new vendor advisory arrived."],
+    ["The patch history is missing", "The vendor flags the standard build. The internal build may already include the fix, but the version number cannot confirm that."],
+    ["Automatic changes paused", "The agent requested the build record from the service owner. The change policy requires evidence before replacing a custom build."],
+    ["Review needed for reporting", "The owner gets one question. Does this build include the vendor fix? The finding stays open and the service remains unchanged."]
+  ],
+  orders: [
+    ["Orders uses an affected version", "The agent matched a new Atlas advisory to version 2.3.1 in the orders service."],
+    ["An update is available", "The deployed inventory confirms the standard build. The agent selected the vendor’s first fixed version, 2.3.4."],
+    ["A refund test failed", "The refund check passed on the original version but failed after the isolated update. The release policy blocked deployment."],
+    ["Orders needs an engineer", "The agent sent the proposed diff and failed test to the service owner. Production is unchanged and the finding remains open."]
+  ]
 };
 
 function showStep(index) {
   currentStep = index;
-  const scenario = scenarios[pkg.value];
-  const workflow = [
-    {
-      label: "Assistant",
-      title: "Does bulletin NP-17 affect our checkout service?",
-      text: "The assistant needs the installed build and the bulletin before it can answer. The selected inventory record is " + pkg.value + ".",
-      next: "Check evidence →"
-    },
-    {
-      label: "North Peak / Source check",
-      title: "Compare " + pkg.value + " with NP-17",
-      text: "Fictional vendor bulletin NP-17 lists standard Atlas releases 2.0.0 through 2.3.3 as affected. Version 2.3.4 is the first fixed release. Custom builds require separate patch records.",
-      next: "See assessment →"
-    },
-    {
-      label: "Assessment / NP-17",
-      title: scenario.assessment,
-      text: scenario.evidence,
-      next: "Review decision →"
-    },
-    {
-      label: "Human review",
-      title: scenario.decision,
-      text: scenario.action + " No system changes were made.",
-      next: "Restart ↻"
-    }
-  ];
-  const step = workflow[index];
-
+  const [title, text] = scenarios[pkg.value][index];
+  const time = ["02:10", "02:11", "02:14", "02:18"][index];
+  const service = pkg.options[pkg.selectedIndex].textContent;
   steps.forEach((button, i) => button.setAttribute("aria-current", i === index ? "step" : "false"));
-  output.querySelector("small").textContent = step.label;
-  output.querySelector("h3").textContent = step.title;
-  output.querySelector("p").textContent = step.text;
-  next.textContent = step.next;
+  output.querySelector("small").textContent = "Simulation / " + service + " / " + time;
+  output.querySelector("h3").textContent = title;
+  output.querySelector("p").textContent = text;
+  next.textContent = ["Confirm match →", "See action →", "Read report →", "Restart ↻"][index];
   if (index === 0 && document.activeElement === back) steps[0].focus();
   back.disabled = index === 0;
 }
 
 steps.forEach((button, index) => button.addEventListener("click", () => showStep(index)));
-pkg.addEventListener("change", () => showStep(currentStep));
+pkg.addEventListener("change", () => showStep(0));
 next.addEventListener("click", () => showStep((currentStep + 1) % steps.length));
 back.addEventListener("click", () => showStep(currentStep - 1));
 showStep(0);

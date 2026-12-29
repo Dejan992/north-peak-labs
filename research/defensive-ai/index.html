@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Defensive AI for Code Security | North Peak Labs</title>
-    <meta name="description" content="Coming soon from North Peak Labs. Specialized defensive AI models for reviewing security findings, proposing code fixes and checking regressions through an API or MCP." />
+    <meta name="description" content="Coming soon from North Peak Labs. A defensive AI agent that monitors approved repositories, matches dependencies to new advisories and verifies fixes under your release policy." />
     <link rel="canonical" href="https://northpeaklabs.studio/research/defensive-ai/" />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="North Peak Labs" />
@@ -12,7 +12,7 @@
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#071413" />
     <meta property="og:title" content="Defensive AI for Code Security | North Peak Labs" />
-    <meta property="og:description" content="Coming soon from North Peak Labs. Specialized defensive AI models for reviewing security findings, proposing code fixes and checking regressions through an API or MCP." />
+    <meta property="og:description" content="Coming soon from North Peak Labs. A defensive AI agent that monitors approved repositories, matches dependencies to new advisories and verifies fixes under your release policy." />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="North Peak Labs" />
@@ -23,7 +23,7 @@
     <meta property="og:image:alt" content="North Peak Labs. Agents move fast. Defense should too." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Defensive AI for Code Security | North Peak Labs" />
-    <meta name="twitter:description" content="Coming soon from North Peak Labs. Specialized defensive AI models for reviewing security findings, proposing code fixes and checking regressions through an API or MCP." />
+    <meta name="twitter:description" content="Coming soon from North Peak Labs. A defensive AI agent that monitors approved repositories, matches dependencies to new advisories and verifies fixes under your release policy." />
     <meta name="twitter:image" content="https://northpeaklabs.studio/og-image.png" />
     <meta name="twitter:image:alt" content="North Peak Labs. Agents move fast. Defense should too." />
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -43,7 +43,7 @@
           "legalName": "North Peak Labs, LLC",
           "url": "https://northpeaklabs.studio/",
           "email": "hello@northpeaklabs.studio",
-          "description": "Coming soon from North Peak Labs. Specialized defensive AI models for reviewing security findings, proposing code fixes and checking regressions through an API or MCP.",
+          "description": "Coming soon from North Peak Labs. A defensive AI agent that monitors approved repositories, matches dependencies to new advisories and verifies fixes under your release policy.",
           "logo": "https://northpeaklabs.studio/mark.png",
           "image": "https://northpeaklabs.studio/og-image.png",
           "founder": { "@id": "https://northpeaklabs.studio/#dejan" },
@@ -65,7 +65,7 @@
           "@id": "https://northpeaklabs.studio/#website",
           "url": "https://northpeaklabs.studio/",
           "name": "North Peak Labs",
-          "description": "Coming soon from North Peak Labs. Specialized defensive AI models for reviewing security findings, proposing code fixes and checking regressions through an API or MCP.",
+          "description": "Coming soon from North Peak Labs. A defensive AI agent that monitors approved repositories, matches dependencies to new advisories and verifies fixes under your release policy.",
           "publisher": { "@id": "https://northpeaklabs.studio/#org" },
           "inLanguage": "en-US"
         },
@@ -74,18 +74,18 @@
           "@id": "https://northpeaklabs.studio/research/defensive-ai/#webpage",
           "url": "https://northpeaklabs.studio/research/defensive-ai/",
           "name": "Defensive AI for Code Security | North Peak Labs",
-          "description": "Coming soon from North Peak Labs. Specialized defensive AI models for reviewing security findings, proposing code fixes and checking regressions through an API or MCP.",
+          "description": "Coming soon from North Peak Labs. A defensive AI agent that monitors approved repositories, matches dependencies to new advisories and verifies fixes under your release policy.",
           "isPartOf": { "@id": "https://northpeaklabs.studio/#website" },
           "about": { "@id": "https://northpeaklabs.studio/#org" },
           "mainEntity": { "@id": "https://northpeaklabs.studio/#org" },
           "primaryImageOfPage": "https://northpeaklabs.studio/og-image.png",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "inLanguage": "en-US"
         }
       ]
     }
     </script>
-    <script defer src="/home.js"></script>
+    <script defer src="/home.js?v=proactive-1"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -106,44 +106,45 @@
         <canvas aria-hidden="true"></canvas>
         <small><span class="dot" aria-hidden="true"></span> Defensive AI <span>/</span> Coming soon</small>
         <h1>Defensive AI for<br /><em>your codebase.</em></h1>
-        <p>We’re building specialized security models that work with your coding agent. Give your agent a security finding and ask for a focused patch, regression checks and a clear explanation of what changed.</p>
+        <p>We’re building an agent that watches your approved repositories for newly disclosed risks. It checks what’s affected, tests a fix and tells you what changed. You don’t need to know the CVE or ask a question.</p>
         <div class="hero-actions">
-          <a href="#method" class="btn primary">Explore the product ↓</a>
-          <a class="method-link" href="#demo">Try the concept demo</a>
+          <a href="#demo" class="btn primary">See the agent at work ↓</a>
+          <a class="method-link" href="#method">Explore integrations</a>
         </div>
       </section>
 
       <section id="product" aria-labelledby="product-title">
         <small>01 <span>/</span> Product under development</small>
-        <h2 id="product-title">What would it take to fix this safely?</h2>
-        <p>Imagine asking your agent to fix a security alert without breaking sign-in. Our planned service would follow how the affected code is used, propose a change and check that existing sign-in tests still pass.</p>
+        <h2 id="product-title">Your first notification could be a fix.</h2>
+        <p>A vendor publishes a security advisory overnight. While your team sleeps, the agent checks the dependency versions in your services, prepares a patch and runs your tests. By morning, you have a record of the fix or a clear reason to step in.</p>
         <div class="grid">
-          <div><h3>Understand the finding</h3><p>Connect a scanner report to the relevant code and published guidance. See which assumptions the model made and what it still needs to check.</p></div>
-          <div><h3>Review the patch</h3><p>Compare a proposed code or dependency change with the original. See why each line needs to change and which behavior should stay the same.</p></div>
-          <div><h3>Check the outcome</h3><p>Run the relevant checks in isolation. Review passing tests, failures and gaps before deciding whether to merge.</p></div>
+          <div><h3>Spot the match</h3><p>Compare new vendor advisories with the versions recorded in your approved repositories. Check deployed versions where your team has connected an inventory.</p></div>
+          <div><h3>Test the change</h3><p>Try the smallest supported update in isolation. Check that the affected version is gone and that critical workflows still pass.</p></div>
+          <div><h3>Report the result</h3><p>Show the diff, test results and deployment status. If a check fails or the evidence is incomplete, pause and ask for review.</p></div>
         </div>
-        <p>Your team would control which repositories the agent can read, what it can propose and who can approve a change.</p>
+        <p>You set the boundaries. Require human approval for every change or preapprove specific low-risk updates. A passing test alone would never authorize deployment.</p>
       </section>
 
       <section id="demo" aria-labelledby="demo-title">
         <small>02 <span>/</span> Simulated workflow</small>
-        <h2 id="demo-title">One alert. Three possible answers.</h2>
-        <p>This fictional example shows the first step only. Change the installed version to see how the evidence affects the recommendation. The demo uses fixed rules and sends no code to a model.</p>
+        <h2 id="demo-title">An overnight fix for checkout.</h2>
+        <p>Follow a simulated overnight run, then switch services to see when the agent would leave a system alone or ask for help. All data is fictional. This demo never accesses or changes your systems.</p>
         <noscript><p>Enable JavaScript to try the interactive demo.</p></noscript>
         <div class="panel" hidden>
           <div class="row package">
-            <label for="pkg">Installed package</label>
+            <label for="pkg">Simulated service</label>
             <select id="pkg">
-              <option>Atlas 2.3.1</option>
-              <option>Atlas 2.3.4</option>
-              <option>Atlas 2.3.1 · custom build</option>
+              <option value="checkout">Checkout</option>
+              <option value="billing">Billing</option>
+              <option value="reports">Reporting</option>
+              <option value="orders">Orders</option>
             </select>
           </div>
           <div class="flow" role="group" aria-label="Demo steps">
-            <button><span>01</span> Ask</button>
-            <button><span>02</span> Check</button>
-            <button><span>03</span> Assess</button>
-            <button><span>04</span> Review</button>
+            <button><span>01</span> Detect</button>
+            <button><span>02</span> Confirm</button>
+            <button><span>03</span> Act</button>
+            <button><span>04</span> Report</button>
           </div>
           <article aria-live="polite" aria-atomic="true">
             <small></small>
@@ -152,7 +153,7 @@
           </article>
           <div class="row controls">
             <button id="back" disabled>← Back</button>
-            <button id="next" class="primary">Check evidence →</button>
+            <button id="next" class="primary">Confirm match →</button>
           </div>
         </div>
       </section>
@@ -163,7 +164,7 @@
         <div class="grid">
           <div>
             <h3>Connect through MCP</h3>
-            <p>Use the Model Context Protocol (MCP) to let a compatible coding agent request a review of an authorized change without leaving your editor.</p>
+            <p>Connect your coding agent through the Model Context Protocol (MCP). Let it receive a finding, inspect the evidence or request a review inside your editor.</p>
           </div>
           <div>
             <h3>Call the inference API</h3>
@@ -171,7 +172,7 @@
           </div>
           <div>
             <h3>Keep control in GitHub</h3>
-            <p>Bring the patch and test evidence into a draft pull request. Planned access controls and audit logs would let your team review each action. Your reviewers decide what ships.</p>
+            <p>Route changes to a draft pull request by default. For preapproved updates, your release workflow would enforce the policy and record each action.</p>
           </div>
         </div>
         <a class="btn primary" href="#pilot">Discuss a pilot ↗</a>
@@ -185,7 +186,7 @@
           <div><h3>Next in training</h3><p>We plan to reward patches that satisfy the security requirement and preserve existing behavior. We’ll measure unnecessary refusals on legitimate defensive requests separately from unsafe actions.</p></div>
           <div><h3>Before release</h3><p>Compare the specialized model with its original version and conventional tools on unseen projects. Count verified repairs, regressions, false alarms and cost per successful fix.</p></div>
         </div>
-        <p>The hosted models, API, MCP connection and automated pull requests are in development. We have yet to demonstrate that a trained model beats our existing tools.</p>
+        <p>Monitoring, hosted models, MCP and automatic patching are planned. Today’s prototype runs locally and requires a human reviewer.</p>
       </section>
       <section id="pilot" aria-labelledby="pilot-title">
         <small>05 <span>/</span> Early design partners</small>
