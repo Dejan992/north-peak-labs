@@ -1,11 +1,12 @@
 # North Peak Labs
 
-> Independent government cloud and AI consulting, based in Mesa, Arizona and serving public-sector teams and prime contractors nationwide.
+> North Peak Labs is a cybersecurity AI company developing specialized defensive models and a managed inference service. In development. No production model access or demonstrated superiority.
 
-North Peak Labs LLC provides scoped cloud modernization, FinOps, AI platform engineering and evaluation, and independent architecture advisory. Engagements follow applicable procurement requirements and agreed scope and access. The firm does not claim government contracts, contract vehicles or blanket certifications; individual founder experience is separate from company past performance.
+The planned service connects approved engineering workflows through GitHub, API and MCP. The public demonstration is a simulation. North Peak Labs LLC also provides public-sector cloud and AI consulting.
 
 ## Pages
-- [Government cloud and AI consulting](https://northpeaklabs.studio/): primary site, capabilities, approach and contracting.
+- [Defensive AI and founding sponsorship](https://northpeaklabs.studio/)
+- [Government cloud and AI consulting](https://northpeaklabs.studio/government/)
 - [Cloud modernization & FinOps](https://northpeaklabs.studio/services/cloud-modernization/)
 - [AI platforms & governance](https://northpeaklabs.studio/services/responsible-ai/)
 - [Architecture & delivery advisory](https://northpeaklabs.studio/services/architecture-advisory/)

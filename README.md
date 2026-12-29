@@ -1,6 +1,6 @@
 # North Peak Labs
 
-[North Peak Labs](https://northpeaklabs.studio/) provides government-focused cloud and AI modernization and independent architecture advisory. The defensive-AI research prototype is preserved separately.
+[North Peak Labs](https://northpeaklabs.studio/) develops specialized defensive AI. The homepage is index.html with defense.css and terrain.js. Government consulting remains at /government/.
 
 ## Deploy
 
