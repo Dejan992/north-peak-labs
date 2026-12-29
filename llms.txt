@@ -10,7 +10,7 @@ North Peak Labs LLC provides scoped cloud modernization, FinOps, AI platform eng
 - [AI platforms & governance](https://northpeaklabs.studio/services/responsible-ai/)
 - [Architecture & delivery advisory](https://northpeaklabs.studio/services/architecture-advisory/)
 - [Capability statement (PDF)](https://northpeaklabs.studio/consulting/capability-statement.pdf)
-- [Defensive AI research](https://northpeaklabs.studio/research/defensive-ai/): simulated prototype, no actual client data.
+- [Defensive AI research](https://northpeaklabs.studio/research/defensive-ai/): specialized defensive security models for coding agents, planned API and MCP access. Coming soon. The public demo is simulated.
 - [Self-hosting LLMs on Kubernetes vs paying per token](https://northpeaklabs.studio/self-hosting-llms-kubernetes/): technical writing.
 
 Contact: [hello@northpeaklabs.studio](mailto:hello@northpeaklabs.studio).
